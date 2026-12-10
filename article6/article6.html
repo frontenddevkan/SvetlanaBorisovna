@@ -1,0 +1,1071 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Конспект занятия по художественно-эстетическому развитию в детском саду. Аппликация «Сказочная птица».">
+<title>Сказочная птица — аппликация</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&family=Marck+Script&display=swap');
+
+#fairy-bird {
+    --gold: #dcb875;
+    --gold-light: #f1dba9;
+    --text: #e9e7df;
+    --muted: #c5c7c1;
+    --dark: #142333;
+    --panel: rgba(255,255,255,.055);
+
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    width: 100%;
+    color: var(--text);
+    background:
+        radial-gradient(ellipse at 50% 0%, #344c53 0%, transparent 48%),
+        radial-gradient(ellipse at 100% 60%, #263b3b 0%, transparent 45%),
+        linear-gradient(155deg,#111e32,#192d37 55%,#111e31);
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.85;
+    border-radius: 12px;
+}
+
+#fairy-bird *,
+#fairy-bird *::before,
+#fairy-bird *::after {
+    box-sizing: border-box;
+}
+
+#fairy-bird .container {
+    width: min(100% - 40px, 920px);
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+#fairy-bird p {
+    margin: 0 0 17px;
+}
+
+#fairy-bird p:last-child {
+    margin-bottom: 0;
+}
+
+#fairy-bird strong {
+    color: var(--gold-light);
+    font-weight: 600;
+}
+
+#fairy-bird .particles {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 1;
+}
+
+#fairy-bird .particle {
+    position: absolute;
+    bottom: -15px;
+    width: 3px;
+    height: 3px;
+    border-radius: 50%;
+    background: #ffe5a0;
+    box-shadow: 0 0 10px 3px rgba(255,214,124,.35);
+    animation: fairy-float linear infinite;
+    opacity: 0;
+}
+
+@keyframes fairy-float {
+    0% { transform: translateY(0); opacity: 0; }
+    15% { opacity: .7; }
+    85% { opacity: .4; }
+    100% { transform: translateY(-100vh) translateX(35px); opacity: 0; }
+}
+
+/* ОБЛОЖКА */
+
+#fairy-bird .hero {
+    position: relative;
+    text-align: center;
+    padding: 75px 20px 65px;
+    border-bottom: 1px solid rgba(220,184,117,.25);
+    background: radial-gradient(ellipse at center,rgba(226,177,91,.12),transparent 70%);
+}
+
+#fairy-bird .eyebrow {
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+}
+
+#fairy-bird .hero h1 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(48px, 9vw, 82px);
+    line-height: 1.05;
+    font-weight: 600;
+    color: var(--gold-light);
+    margin: 0;
+    text-shadow: 0 3px 25px rgba(237,188,104,.2);
+}
+
+#fairy-bird .subtitle {
+    font-family: 'Marck Script', cursive;
+    font-size: clamp(23px, 4vw, 32px);
+    color: #e5d6b7;
+    margin-top: 15px;
+}
+
+#fairy-bird .bird {
+    display: block;
+    width: min(245px, 75%);
+    margin: 25px auto 15px;
+    filter: drop-shadow(0 0 20px rgba(255,191,91,.2));
+    animation: bird-glow 5s ease-in-out infinite;
+}
+
+@keyframes bird-glow {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-7px); }
+}
+
+#fairy-bird .ornament {
+    color: var(--gold);
+    font-size: 17px;
+    letter-spacing: 10px;
+    margin: 20px 0;
+    opacity: .8;
+}
+
+#fairy-bird .hero-description {
+    max-width: 700px;
+    margin: 0 auto;
+    color: #e3e1d8;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 23px;
+    line-height: 1.65;
+}
+
+/* ОСНОВНОЙ ТЕКСТ */
+
+#fairy-bird .content {
+    padding: 55px 0 65px;
+}
+
+#fairy-bird .section {
+    margin-bottom: 46px;
+}
+
+#fairy-bird .section-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+#fairy-bird .section-number {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 34px;
+    color: var(--gold);
+    opacity: .8;
+    flex-shrink: 0;
+}
+
+#fairy-bird .section-heading h2 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(27px, 4vw, 36px);
+    line-height: 1.2;
+    font-weight: 600;
+    color: var(--gold-light);
+    margin: 0;
+}
+
+#fairy-bird .card {
+    padding: 25px 30px;
+    background: var(--panel);
+    border: 1px solid rgba(220,184,117,.2);
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0,0,0,.1);
+}
+
+#fairy-bird .purpose {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 25px;
+    line-height: 1.6;
+    color: #f1e7d2;
+}
+
+#fairy-bird .task {
+    padding: 15px 0 15px 21px;
+    border-left: 2px solid rgba(220,184,117,.65);
+    margin-bottom: 17px;
+}
+
+#fairy-bird .task:last-child {
+    margin-bottom: 0;
+}
+
+#fairy-bird .task h3 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 24px;
+    color: var(--gold);
+    margin: 0 0 6px;
+}
+
+/* МАТЕРИАЛЫ */
+
+#fairy-bird .materials {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0,1fr));
+    gap: 15px;
+}
+
+#fairy-bird .material {
+    padding: 21px;
+    background: rgba(255,255,255,.045);
+    border: 1px solid rgba(220,184,117,.16);
+    border-radius: 10px;
+}
+
+#fairy-bird .material-icon {
+    font-size: 26px;
+    margin-bottom: 7px;
+}
+
+#fairy-bird .material h3 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 23px;
+    line-height: 1.3;
+    color: var(--gold);
+    margin: 0 0 9px;
+}
+
+#fairy-bird .material p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--muted);
+}
+
+/* ХОД ЗАНЯТИЯ */
+
+#fairy-bird .story {
+    position: relative;
+    padding-left: 32px;
+}
+
+#fairy-bird .story::before {
+    content: "";
+    position: absolute;
+    left: 7px;
+    top: 10px;
+    bottom: 10px;
+    width: 1px;
+    background: linear-gradient(transparent,var(--gold),transparent);
+}
+
+#fairy-bird .step {
+    position: relative;
+    margin-bottom: 25px;
+    padding: 25px 28px;
+    background: rgba(255,255,255,.045);
+    border: 1px solid rgba(220,184,117,.15);
+    border-radius: 12px;
+    transition: background .3s ease, border-color .3s ease, transform .3s ease;
+}
+
+#fairy-bird .step::before {
+    content: "✦";
+    position: absolute;
+    left: -33px;
+    top: 26px;
+    color: var(--gold);
+    font-size: 17px;
+}
+
+#fairy-bird .step:hover {
+    background: rgba(255,255,255,.07);
+    border-color: rgba(220,184,117,.4);
+    transform: translateX(3px);
+}
+
+#fairy-bird .step h3 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 27px;
+    line-height: 1.3;
+    color: var(--gold-light);
+    margin: 0 0 17px;
+}
+
+#fairy-bird .step p {
+    color: var(--text);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+#fairy-bird .verse {
+    padding: 22px 18px;
+    margin: 22px auto;
+    max-width: 590px;
+    text-align: center;
+    font-family: 'Marck Script', cursive;
+    font-size: 25px;
+    line-height: 1.7;
+    color: #f1dfb8;
+    background: rgba(220,184,117,.07);
+    border-top: 1px solid rgba(220,184,117,.3);
+    border-bottom: 1px solid rgba(220,184,117,.3);
+}
+
+#fairy-bird .dialogue {
+    padding: 13px 18px;
+    margin: 17px 0;
+    color: #f0dfb9;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 22px;
+    line-height: 1.6;
+    border-left: 2px solid var(--gold);
+    background: rgba(220,184,117,.045);
+    border-radius: 0 8px 8px 0;
+}
+
+/* ЗАКЛЮЧЕНИЕ */
+
+#fairy-bird .conclusion {
+    text-align: center;
+    padding: 50px 20px;
+    border-top: 1px solid rgba(220,184,117,.25);
+    background: radial-gradient(ellipse at center,rgba(226,177,91,.12),transparent 75%);
+}
+
+#fairy-bird .conclusion h2 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(29px, 5vw, 39px);
+    color: var(--gold-light);
+    margin: 0 0 14px;
+}
+
+#fairy-bird .conclusion p {
+    max-width: 680px;
+    margin: auto;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 23px;
+    line-height: 1.65;
+}
+
+#fairy-bird .footer {
+    text-align: center;
+    padding: 20px;
+    color: rgba(255,244,220,.45);
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+/* ПОЯВЛЕНИЕ ПРИ ПРОКРУТКЕ */
+
+#fairy-bird .reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity .7s ease, transform .7s ease;
+}
+
+#fairy-bird .reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#fairy-bird .to-top {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 99;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid var(--gold);
+    background: #172c36;
+    color: var(--gold-light);
+    font-size: 21px;
+    cursor: pointer;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .3s;
+}
+
+#fairy-bird .to-top.visible {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+@media(max-width:600px) {
+    #fairy-bird {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    #fairy-bird .hero {
+        padding: 55px 15px;
+    }
+
+    #fairy-bird .container {
+        width: calc(100% - 30px);
+    }
+
+    #fairy-bird .content {
+        padding-top: 38px;
+    }
+
+    #fairy-bird .card {
+        padding: 20px;
+    }
+
+    #fairy-bird .materials {
+        grid-template-columns: 1fr;
+    }
+
+    #fairy-bird .step {
+        padding: 20px;
+    }
+
+    #fairy-bird .story {
+        padding-left: 25px;
+    }
+
+    #fairy-bird .step::before {
+        left: -26px;
+    }
+
+    #fairy-bird .step p {
+        font-size: 14px;
+    }
+
+    #fairy-bird .verse {
+        font-size: 22px;
+    }
+
+    #fairy-bird .dialogue {
+        font-size: 20px;
+    }
+
+    #fairy-bird .purpose {
+        font-size: 22px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    #fairy-bird *,
+    #fairy-bird *::before {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    #fairy-bird .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
+</style>
+</head>
+
+<body style="margin:0">
+
+<article id="fairy-bird">
+
+<div class="particles" aria-hidden="true"></div>
+
+<!-- ОБЛОЖКА -->
+
+<header class="hero">
+<div class="container">
+
+    <div class="eyebrow">
+        Художественно-эстетическое развитие · Аппликация
+    </div>
+
+    <h1>Сказочная птица</h1>
+
+    <div class="subtitle">
+        Путешествие в мир творчества и волшебства
+    </div>
+
+    <!-- Иллюстрация Жар-птицы -->
+
+    <svg class="bird" viewBox="0 0 300 260"
+         xmlns="http://www.w3.org/2000/svg"
+         fill="none" role="img" aria-label="Золотая сказочная птица">
+
+        <defs>
+            <linearGradient id="birdGold" x1="0" y1="0" x2="1" y2="1">
+                <stop stop-color="#fff0b0"/>
+                <stop offset=".5" stop-color="#dba84e"/>
+                <stop offset="1" stop-color="#9d6835"/>
+            </linearGradient>
+            <linearGradient id="birdFeather" x1="0" y1="0" x2="0" y2="1">
+                <stop stop-color="#ffdc83"/>
+                <stop offset="1" stop-color="#bc713f"/>
+            </linearGradient>
+        </defs>
+
+        <!-- Хвост -->
+
+        <g stroke="url(#birdGold)" stroke-width="5" stroke-linecap="round">
+            <path d="M140 145 Q80 100 35 25 Q85 55 145 125"/>
+            <path d="M145 150 Q75 145 18 105 Q90 105 145 140"/>
+            <path d="M145 155 Q65 185 40 245 Q105 205 150 160"/>
+            <path d="M155 150 Q155 70 185 12 Q195 80 165 145"/>
+            <path d="M155 160 Q200 110 265 75 Q235 145 165 170"/>
+            <path d="M155 165 Q210 175 270 230 Q210 220 160 175"/>
+        </g>
+
+        <!-- Тело -->
+
+        <path d="M115 145 Q125 100 174 102 Q207 110 210 145
+                 Q205 180 170 188 Q125 185 115 145Z"
+              fill="url(#birdGold)" stroke="#ffe8a0" stroke-width="2"/>
+
+        <!-- Крыло -->
+
+        <path d="M145 135 Q170 65 235 58 Q215 105 185 151
+                 Q165 163 145 135Z"
+              fill="url(#birdFeather)" stroke="#ffe8a0" stroke-width="2"/>
+
+        <path d="M155 137 Q188 95 222 72
+                 M164 143 Q190 130 208 103
+                 M150 132 Q175 100 185 82"
+              stroke="#fff0ba" stroke-width="2"/>
+
+        <!-- Шея и голова -->
+
+        <path d="M185 116 Q205 72 191 48
+                 Q185 27 211 27 Q235 35 223 62
+                 Q217 85 210 113"
+              fill="url(#birdGold)" stroke="#ffe8a0" stroke-width="2"/>
+
+        <circle cx="211" cy="39" r="13" fill="url(#birdGold)"/>
+        <path d="M223 37 L247 43 L224 48Z" fill="#e5b55d"/>
+        <circle cx="215" cy="36" r="2.5" fill="#172c36"/>
+
+        <!-- Хохолок -->
+
+        <path d="M209 26 Q207 4 222 2 Q218 17 214 27
+                 M214 27 Q230 10 238 15 Q228 25 217 31"
+              stroke="#f7d58b" stroke-width="3"/>
+
+        <!-- Золотые искры -->
+
+        <g fill="#e8c77d">
+            <circle cx="80" cy="63" r="4"/>
+            <circle cx="45" cy="111" r="3"/>
+            <circle cx="83" cy="205" r="4"/>
+            <circle cx="188" cy="17" r="3"/>
+            <circle cx="256" cy="104" r="3"/>
+            <circle cx="242" cy="206" r="4"/>
+        </g>
+
+        <path d="M143 186 L133 208 L151 198 L166 211 L160 184"
+              fill="#dba84e"/>
+
+    </svg>
+
+    <div class="ornament">✧ ❈ ✧</div>
+
+    <p class="hero-description">
+        В мире сказок живут удивительные птицы.
+        Они приносят людям свет, счастье и вдохновение.
+        Сегодня мы отправимся в творческое путешествие,
+        чтобы создать собственную волшебную птицу
+        из разноцветной бумаги!
+    </p>
+
+</div>
+</header>
+
+
+<main class="container content">
+
+    <!-- ЦЕЛЬ -->
+
+    <section class="section reveal">
+
+        <div class="section-heading">
+            <span class="section-number">01</span>
+            <h2>Цель занятия</h2>
+        </div>
+
+        <div class="card">
+            <p class="purpose">
+                Научить детей выполнять аппликацию по образцу,
+                используя цветную бумагу разных цветов.
+                Формировать интерес к данному виду творческой деятельности.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- ЗАДАЧИ -->
+
+    <section class="section reveal">
+
+        <div class="section-heading">
+            <span class="section-number">02</span>
+            <h2>Задачи занятия</h2>
+        </div>
+
+        <div class="card">
+
+            <div class="task">
+                <h3>✧ Образовательные</h3>
+                <p>
+                    Учить передавать образ сказочной птицы,
+                    подчёркивая её необычность и яркость.
+                    Учить украшать отдельные части и детали изображения.
+                    Закреплять умение вырезать части предмета
+                    разной формы и составлять из них целостное изображение.
+                </p>
+            </div>
+
+            <div class="task">
+                <h3>✧ Развивающие</h3>
+                <p>
+                    Развивать воображение, активность, творческие
+                    способности и внимание детей.
+                </p>
+            </div>
+
+            <div class="task">
+                <h3>✧ Воспитательные</h3>
+                <p>
+                    Воспитывать аккуратность, усидчивость,
+                    уважение и интерес к культуре русского народа
+                    и народов мира.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- МАТЕРИАЛЫ -->
+
+    <section class="section reveal">
+
+        <div class="section-heading">
+            <span class="section-number">03</span>
+            <h2>Материалы и оборудование</h2>
+        </div>
+
+        <div class="materials">
+
+            <div class="material">
+                <div class="material-icon">🪶</div>
+                <h3>Наглядные материалы</h3>
+                <p>
+                    Образец аппликации «Сказочная птица»,
+                    иллюстрации с изображениями птиц,
+                    иллюстрации к сказкам «Конёк-Горбунок»,
+                    «Жар-птица и Василиса-царевна»,
+                    «Иван-Царевич и Серый волк».
+                </p>
+            </div>
+
+            <div class="material">
+                <div class="material-icon">🎨</div>
+                <h3>Материалы для творчества</h3>
+                <p>
+                    Цветной картон, полоски цветной бумаги,
+                    клей, ножницы, салфетка.
+                </p>
+            </div>
+
+            <div class="material">
+                <div class="material-icon">🎵</div>
+                <h3>Музыкальное сопровождение</h3>
+                <p>
+                    Аудиозаписи «Голоса птиц» и «Звуки леса».
+                </p>
+            </div>
+
+            <div class="material">
+                <div class="material-icon">📚</div>
+                <h3>Предварительная работа</h3>
+                <p>
+                    Чтение русских народных сказок
+                    «Жар-птица и Василиса-царевна»,
+                    «Конёк-Горбунок» и других произведений.
+                    Рассматривание иллюстраций.
+                    Лепка и рисование на тему «Сказочная птица».
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ХОД ЗАНЯТИЯ -->
+
+    <section class="section reveal">
+
+        <div class="section-heading">
+            <span class="section-number">04</span>
+            <h2>Ход занятия</h2>
+        </div>
+
+        <div class="story">
+
+            <!-- ЭТАП 1 -->
+
+            <div class="step">
+
+                <h3>В гостях у сказки</h3>
+
+                <p>
+                    Под звуки утреннего леса, где солнечные лучи
+                    нежно касаются листьев деревьев, словно приглашая
+                    в мир фантазий и чудес, начинается наше занятие.
+                    Воспитатель встречает детей с теплотой
+                    и загадочностью:
+                </p>
+
+                <div class="verse">
+                    Тише, дети, не шумите,<br>
+                    Нашу сказку не спугните.<br>
+                    Здесь случаются чудеса.<br>
+                    Сказка спряталась пока!<br>
+                    Но не печальтесь, улыбнитесь —<br>
+                    Сказка дарит нам сюрприз!
+                </div>
+
+                <p>
+                    Ребята с любопытством прислушиваются, ведь каждый
+                    из них знает, что сказка всегда приносит радость
+                    и неожиданные открытия.
+                </p>
+
+                <div class="dialogue">
+                    — Друзья мои, любите ли вы сказки?
+                    Я уверена, что да! Но скажите мне,
+                    насколько хорошо вы их знаете?
+                </div>
+
+                <p>
+                    Дети с воодушевлением начинают вспоминать
+                    знакомые сказочные строки:
+                </p>
+
+                <div class="dialogue">
+                    «Долго ли, коротко ли…»<br>
+                    «У Лукоморья дуб зелёный…»<br>
+                    «Давно это было…»<br>
+                    «И я там был. Мёд-пиво пил…»<br>
+                    «Жили-были…»
+                </div>
+
+                <p>
+                    Воспитатель с радостью слушает ответы детей,
+                    понимая, сколько удивительных историй уже
+                    стало частью их маленьких сердец.
+                </p>
+
+            </div>
+
+
+            <!-- ЭТАП 2 -->
+
+            <div class="step">
+
+                <h3>Знакомство со сказочной птицей</h3>
+
+                <div class="dialogue">
+                    — Отлично справились! И теперь, когда наши сердца
+                    наполнены сказками, давайте вспомним тех,
+                    кто особенно близок сердцам наших предков, —
+                    Жар-птицу!
+                </div>
+
+                <p>
+                    Дети оживлённо называют сказки, в которых
+                    сияющая птица занимает особое место.
+                </p>
+
+                <div class="dialogue">
+                    — Тема сегодняшнего занятия —
+                    «Сказочная птица»!
+                </div>
+
+                <p>
+                    Воспитатель предлагает детям создать своего
+                    собственного волшебного крылатого друга,
+                    но прежде приглашает их взглянуть на удивительную
+                    поляну, где собрались самые разнообразные птицы.
+                </p>
+
+                <p>
+                    Издревле образы птиц занимали особое место
+                    в сказаниях и преданиях народов мира.
+                    Их наделяли волшебными способностями,
+                    считали символами счастья, света и удачи.
+                    Птицы словно посланники небес летели сквозь века,
+                    оставляя свой след в легендах и мифах.
+                </p>
+
+                <div class="dialogue">
+                    — В далёкие времена наши предки очень любили
+                    изображать этих прекрасных созданий, наделяя
+                    их невероятными способностями. Они вышивали
+                    птиц на полотенцах и одежде, украшали ими
+                    предметы быта. Почему же так привлекал людей
+                    этот образ? Что отличает сказочных птиц от настоящих?
+                </div>
+
+                <p>
+                    Дети делятся своими мыслями, рассказывают
+                    о ярких красках, причудливых формах крыльев
+                    и хвостов, необыкновенных хохолках.
+                </p>
+
+                <p>
+                    И хотя каждая сказочная птица уникальна,
+                    все они имеют общие черты: голову, туловище,
+                    крылья, хвост и перья.
+                </p>
+
+            </div>
+
+
+            <!-- ЭТАП 3 -->
+
+            <div class="step">
+
+                <h3>Мастерская волшебства</h3>
+
+                <div class="dialogue">
+                    — Посмотрите, как можно создать такую птичку
+                    из простых геометрических форм, — говорит
+                    воспитатель, беря в руки ножницы.
+                </div>
+
+                <p>
+                    Воспитатель демонстрирует, как из квадрата,
+                    прямоугольника и других геометрических фигур
+                    можно вырезать детали для изображения птицы.
+                </p>
+
+                <div class="dialogue">
+                    — Как вырезать круг, овал, треугольник?
+                </div>
+
+                <p>
+                    — спрашивает воспитатель, предоставляя детям
+                    возможность проявить свои знания и умения.
+                </p>
+
+                <p>
+                    А затем наступает момент волшебства:
+                    на бумаге появляются силуэты птиц, которые
+                    постепенно обретают жизнь благодаря ярким цветам
+                    и необычным узорам.
+                </p>
+
+                <p>
+                    Хвосты становятся настоящим украшением,
+                    ведь именно они придают каждой птичке
+                    её неповторимый сказочный образ.
+                </p>
+
+                <div class="dialogue">
+                    — Ваша сказочная птица должна быть уникальной!
+                    Чем более необычной и интересной она получится,
+                    тем больше радости и восхищения вызовет!
+                </div>
+
+            </div>
+
+
+            <!-- ЭТАП 4 -->
+
+            <div class="step">
+
+                <h3>Минута творчества</h3>
+
+                <p>
+                    В тишине комнаты раздаются лишь шорох бумаги
+                    и лёгкий шелест ножниц. Каждый ребёнок погружён
+                    в своё маленькое чудо, создавая собственную
+                    сказочную историю.
+                </p>
+
+                <p>
+                    Яркие перья, необычные узоры, причудливые формы —
+                    каждая деталь становится частью неповторимого
+                    волшебного образа.
+                </p>
+
+                <p>
+                    Дети самостоятельно подбирают цвета,
+                    располагают детали на картоне, составляют
+                    композицию и аккуратно приклеивают элементы.
+                </p>
+
+            </div>
+
+
+            <!-- ЭТАП 5 -->
+
+            <div class="step">
+
+                <h3>Парад сказочных птиц</h3>
+
+                <p>
+                    Когда все работы завершены, воспитатель обращает
+                    внимание детей на аккуратность исполнения,
+                    хвалит их за старание и приглашает полюбоваться
+                    результатами творчества.
+                </p>
+
+                <p>
+                    Стена украшена целым семейством волшебных птиц,
+                    каждая из которых готова отправиться
+                    в путешествие по страницам новых сказок.
+                </p>
+
+                <div class="dialogue">
+                    — Мы отлично потрудились сегодня!
+                    Ваши поделки просто восхитительны!
+                </div>
+
+                <p>
+                    Воспитатель подводит итоги занятия, отмечая
+                    старание, фантазию и творческую индивидуальность
+                    каждого ребёнка.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- ЗАКЛЮЧЕНИЕ -->
+
+<footer class="conclusion">
+
+    <div class="container">
+
+        <div class="ornament">✧ ❈ ✧</div>
+
+        <h2>У каждой птицы — своя сказка!</h2>
+
+        <p>
+            Пусть детская фантазия всегда будет крылатой,
+            творчество — ярким, а мир вокруг наполнен
+            красотой, добротой и настоящими чудесами!
+        </p>
+
+        <div class="ornament">✧ ❈ ✧</div>
+
+    </div>
+
+</footer>
+
+<div class="footer">
+    МИР ДЕТСТВА · МИР ТВОРЧЕСТВА · МИР ЧУДЕС
+</div>
+
+<button class="to-top" type="button" aria-label="Наверх">↑</button>
+
+</article>
+
+
+<script>
+(function() {
+
+    const root = document.getElementById('fairy-bird');
+    if (!root) return;
+
+    // Создание мерцающих частиц
+
+    const particleBox = root.querySelector('.particles');
+
+    for (let i = 0; i < 28; i++) {
+
+        const particle = document.createElement('span');
+
+        particle.className = 'particle';
+        particle.style.left = Math.random() * 100 + '%';
+        particle.style.animationDuration = (8 + Math.random() * 12) + 's';
+        particle.style.animationDelay = (Math.random() * 12) + 's';
+
+        particleBox.appendChild(particle);
+    }
+
+    // Плавное появление разделов
+
+    const sections = root.querySelectorAll('.reveal');
+
+    if ('IntersectionObserver' in window) {
+
+        const observer = new IntersectionObserver(function(entries) {
+
+            entries.forEach(function(entry) {
+
+                if (entry.isIntersecting) {
+
+                    entry.target.classList.add('show');
+                    observer.unobserve(entry.target);
+
+                }
+
+            });
+
+        }, { threshold: 0.08 });
+
+        sections.forEach(function(section) {
+            observer.observe(section);
+        });
+
+    } else {
+
+        sections.forEach(function(section) {
+            section.classList.add('show');
+        });
+
+    }
+
+    // Кнопка прокрутки наверх
+
+    const topButton = root.querySelector('.to-top');
+
+    window.addEventListener('scroll', function() {
+
+        topButton.classList.toggle(
+            'visible',
+            window.scrollY > 500
+        );
+
+    }, { passive: true });
+
+    topButton.addEventListener('click', function() {
+
+        root.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+        });
+
+    });
+
+})();
+</script>
+
+</body>
+</html>
