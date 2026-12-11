@@ -4,467 +4,856 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Конспект занятия по художественно-эстетическому развитию в детском саду. Аппликация «Сказочная птица».">
-<title>Сказочная птица — аппликация</title>
+<meta name="description" content="Непосредственная образовательная деятельность с детьми подготовительной группы «Книжкины именины».">
+<title>Книжкины именины — путешествие в Книгоград</title>
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&family=Marck+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap');
 
-#fairy-bird {
-    --gold: #dcb875;
-    --gold-light: #f1dba9;
-    --text: #e9e7df;
-    --muted: #c5c7c1;
-    --dark: #142333;
-    --panel: rgba(255,255,255,.055);
+#book-city {
+    --ink: #30434b;
+    --muted: #64777b;
+    --teal: #4b9991;
+    --teal-dark: #32766f;
+    --mint: #dcefe6;
+    --coral: #e78c79;
+    --coral-light: #fae4dc;
+    --yellow: #e9bd64;
+    --yellow-light: #fff1cd;
+    --lavender: #e8e3f5;
+    --paper: #fffaf0;
+    --white: #ffffff;
 
     position: relative;
     isolation: isolate;
     overflow: hidden;
     width: 100%;
-    color: var(--text);
+    color: var(--ink);
     background:
-        radial-gradient(ellipse at 50% 0%, #344c53 0%, transparent 48%),
-        radial-gradient(ellipse at 100% 60%, #263b3b 0%, transparent 45%),
-        linear-gradient(155deg,#111e32,#192d37 55%,#111e31);
-    font-family: 'Montserrat', Arial, sans-serif;
+        radial-gradient(ellipse at 5% 10%, rgba(233,189,100,.12), transparent 35%),
+        radial-gradient(ellipse at 95% 35%, rgba(75,153,145,.10), transparent 35%),
+        #fffaf1;
+    font-family: 'Nunito', Arial, sans-serif;
     font-size: 16px;
-    line-height: 1.85;
-    border-radius: 12px;
+    line-height: 1.8;
+    border-radius: 14px;
 }
 
-#fairy-bird *,
-#fairy-bird *::before,
-#fairy-bird *::after {
+#book-city *,
+#book-city *::before,
+#book-city *::after {
     box-sizing: border-box;
 }
 
-#fairy-bird .container {
-    width: min(100% - 40px, 920px);
+#book-city h1,
+#book-city h2,
+#book-city h3,
+#book-city p {
+    margin-top: 0;
+}
+
+#book-city p:last-child {
+    margin-bottom: 0;
+}
+
+#book-city p {
+    margin-bottom: 15px;
+}
+
+#book-city strong {
+    color: #32766f;
+    font-weight: 800;
+}
+
+#book-city .bc-container {
+    width: min(100% - 42px, 1050px);
     margin: 0 auto;
     position: relative;
     z-index: 2;
 }
 
-#fairy-bird p {
-    margin: 0 0 17px;
-}
-
-#fairy-bird p:last-child {
-    margin-bottom: 0;
-}
-
-#fairy-bird strong {
-    color: var(--gold-light);
-    font-weight: 600;
-}
-
-#fairy-bird .particles {
+#book-city .bc-particles {
     position: absolute;
     inset: 0;
     pointer-events: none;
-    overflow: hidden;
     z-index: 1;
+    overflow: hidden;
 }
 
-#fairy-bird .particle {
+#book-city .bc-sparkle {
     position: absolute;
-    bottom: -15px;
-    width: 3px;
-    height: 3px;
+    width: 7px;
+    height: 7px;
+    background: var(--yellow);
     border-radius: 50%;
-    background: #ffe5a0;
-    box-shadow: 0 0 10px 3px rgba(255,214,124,.35);
-    animation: fairy-float linear infinite;
-    opacity: 0;
+    opacity: .35;
+    box-shadow: 0 0 12px rgba(233,189,100,.5);
+    animation: bc-sparkle 4s ease-in-out infinite;
 }
 
-@keyframes fairy-float {
-    0% { transform: translateY(0); opacity: 0; }
-    15% { opacity: .7; }
-    85% { opacity: .4; }
-    100% { transform: translateY(-100vh) translateX(35px); opacity: 0; }
+@keyframes bc-sparkle {
+    0%,100% { transform: scale(.5); opacity: .2; }
+    50% { transform: scale(1.3); opacity: .75; }
 }
 
-/* ОБЛОЖКА */
+/* ==================================
+   ОБЛОЖКА
+================================== */
 
-#fairy-bird .hero {
+#book-city .bc-hero {
     position: relative;
+    padding: 80px 20px 70px;
     text-align: center;
-    padding: 75px 20px 65px;
-    border-bottom: 1px solid rgba(220,184,117,.25);
-    background: radial-gradient(ellipse at center,rgba(226,177,91,.12),transparent 70%);
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 50% 70%, rgba(255,255,255,.85), transparent 65%),
+        linear-gradient(135deg,#e1f1e7 0%,#fff3d8 50%,#f8e2d9 100%);
+    border-bottom: 1px solid rgba(75,153,145,.15);
 }
 
-#fairy-bird .eyebrow {
-    color: var(--gold);
+#book-city .bc-hero::before,
+#book-city .bc-hero::after {
+    content: "";
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    border: 1px solid rgba(75,153,145,.14);
+    pointer-events: none;
+}
+
+#book-city .bc-hero::before {
+    top: -150px;
+    left: -90px;
+    box-shadow: 0 0 0 25px rgba(75,153,145,.035),
+                0 0 0 50px rgba(75,153,145,.025);
+}
+
+#book-city .bc-hero::after {
+    right: -120px;
+    bottom: -170px;
+    box-shadow: 0 0 0 25px rgba(231,140,121,.04),
+                0 0 0 50px rgba(231,140,121,.03);
+}
+
+#book-city .bc-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 9px 18px;
+    border-radius: 30px;
+    background: rgba(255,255,255,.7);
+    border: 1px solid rgba(75,153,145,.2);
+    color: var(--teal-dark);
     font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 4px;
+    font-weight: 800;
+    letter-spacing: 2px;
     text-transform: uppercase;
-    margin-bottom: 22px;
 }
 
-#fairy-bird .hero h1 {
-    font-family: 'Cormorant Garamond', Georgia, serif;
-    font-size: clamp(48px, 9vw, 82px);
-    line-height: 1.05;
+#book-city .bc-hero h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(45px, 8vw, 88px);
+    line-height: 1.12;
+    font-weight: 700;
+    color: #32776f;
+    margin: 24px 0 12px;
+    text-shadow: 2px 3px 0 rgba(255,255,255,.8);
+}
+
+#book-city .bc-hero-subtitle {
+    font-family: 'Comfortaa', sans-serif;
+    font-size: clamp(16px, 3vw, 22px);
     font-weight: 600;
-    color: var(--gold-light);
-    margin: 0;
-    text-shadow: 0 3px 25px rgba(237,188,104,.2);
+    color: #9c7156;
+    letter-spacing: .5px;
 }
 
-#fairy-bird .subtitle {
-    font-family: 'Marck Script', cursive;
-    font-size: clamp(23px, 4vw, 32px);
-    color: #e5d6b7;
-    margin-top: 15px;
-}
-
-#fairy-bird .bird {
+#book-city .bc-book-art {
     display: block;
-    width: min(245px, 75%);
-    margin: 25px auto 15px;
-    filter: drop-shadow(0 0 20px rgba(255,191,91,.2));
-    animation: bird-glow 5s ease-in-out infinite;
+    width: min(410px,90%);
+    margin: 15px auto 5px;
+    overflow: visible;
+    filter: drop-shadow(0 16px 16px rgba(73,95,82,.15));
+    animation: bc-book-float 5s ease-in-out infinite;
 }
 
-@keyframes bird-glow {
-    0%,100% { transform: translateY(0); }
-    50% { transform: translateY(-7px); }
+@keyframes bc-book-float {
+    0%,100% { transform: translateY(0) rotate(-1deg); }
+    50% { transform: translateY(-9px) rotate(1deg); }
 }
 
-#fairy-bird .ornament {
-    color: var(--gold);
-    font-size: 17px;
-    letter-spacing: 10px;
-    margin: 20px 0;
-    opacity: .8;
-}
-
-#fairy-bird .hero-description {
+#book-city .bc-hero-description {
     max-width: 700px;
-    margin: 0 auto;
-    color: #e3e1d8;
-    font-family: 'Cormorant Garamond', Georgia, serif;
+    margin: 20px auto 0;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(19px,3vw,25px);
+    line-height: 1.7;
+    color: #53686a;
+}
+
+#book-city .bc-decoration {
+    color: var(--coral);
     font-size: 23px;
-    line-height: 1.65;
+    letter-spacing: 13px;
+    margin: 22px 0;
 }
 
-/* ОСНОВНОЙ ТЕКСТ */
+/* ==================================
+   ОБЩАЯ СТРУКТУРА
+================================== */
 
-#fairy-bird .content {
-    padding: 55px 0 65px;
+#book-city .bc-main {
+    padding: 65px 0 70px;
 }
 
-#fairy-bird .section {
-    margin-bottom: 46px;
+#book-city .bc-section {
+    margin-bottom: 55px;
 }
 
-#fairy-bird .section-heading {
+#book-city .bc-section-title {
     display: flex;
     align-items: center;
-    gap: 15px;
-    margin-bottom: 20px;
+    gap: 16px;
+    margin-bottom: 23px;
 }
 
-#fairy-bird .section-number {
-    font-family: 'Cormorant Garamond', Georgia, serif;
-    font-size: 34px;
-    color: var(--gold);
-    opacity: .8;
+#book-city .bc-section-number {
+    width: 47px;
+    height: 47px;
     flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    background: var(--mint);
+    color: var(--teal-dark);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 24px;
+    font-weight: 700;
+    transform: rotate(-4deg);
 }
 
-#fairy-bird .section-heading h2 {
-    font-family: 'Cormorant Garamond', Georgia, serif;
-    font-size: clamp(27px, 4vw, 36px);
-    line-height: 1.2;
-    font-weight: 600;
-    color: var(--gold-light);
+#book-city .bc-section-title h2 {
+    margin: 0;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(26px,4vw,36px);
+    line-height: 1.25;
+    color: #385e5c;
+}
+
+#book-city .bc-card {
+    background: rgba(255,255,255,.82);
+    border: 1px solid #eee8d9;
+    border-radius: 17px;
+    padding: 28px 32px;
+    box-shadow: 0 8px 26px rgba(68,86,74,.055);
+}
+
+#book-city .bc-purpose {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 22px;
+    line-height: 1.7;
+    color: #506368;
     margin: 0;
 }
 
-#fairy-bird .card {
-    padding: 25px 30px;
-    background: var(--panel);
-    border: 1px solid rgba(220,184,117,.2);
-    border-radius: 12px;
-    box-shadow: 0 8px 30px rgba(0,0,0,.1);
+#book-city .bc-card-accent {
+    border-left: 5px solid var(--teal);
 }
 
-#fairy-bird .purpose {
-    font-family: 'Cormorant Garamond', Georgia, serif;
-    font-size: 25px;
-    line-height: 1.6;
-    color: #f1e7d2;
-}
+/* ==================================
+   ПРОГРАММНЫЕ ЗАДАЧИ
+================================== */
 
-#fairy-bird .task {
-    padding: 15px 0 15px 21px;
-    border-left: 2px solid rgba(220,184,117,.65);
-    margin-bottom: 17px;
-}
-
-#fairy-bird .task:last-child {
-    margin-bottom: 0;
-}
-
-#fairy-bird .task h3 {
-    font-family: 'Cormorant Garamond', Georgia, serif;
-    font-size: 24px;
-    color: var(--gold);
-    margin: 0 0 6px;
-}
-
-/* МАТЕРИАЛЫ */
-
-#fairy-bird .materials {
+#book-city .bc-tasks {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0,1fr));
-    gap: 15px;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 17px;
 }
 
-#fairy-bird .material {
-    padding: 21px;
-    background: rgba(255,255,255,.045);
-    border: 1px solid rgba(220,184,117,.16);
-    border-radius: 10px;
+#book-city .bc-task {
+    padding: 24px;
+    border-radius: 15px;
+    background: white;
+    border: 1px solid #eee9dc;
+    box-shadow: 0 7px 20px rgba(70,80,70,.045);
+    transition: transform .3s ease, box-shadow .3s ease;
 }
 
-#fairy-bird .material-icon {
-    font-size: 26px;
-    margin-bottom: 7px;
+#book-city .bc-task:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 13px 27px rgba(70,80,70,.09);
 }
 
-#fairy-bird .material h3 {
-    font-family: 'Cormorant Garamond', Georgia, serif;
+#book-city .bc-task.education {
+    background: #edf6ef;
+    border-color: #d5e8d9;
+}
+
+#book-city .bc-task.development {
+    background: #fff2e9;
+    border-color: #f5dfd1;
+}
+
+#book-city .bc-task.upbringing {
+    background: #f0eef9;
+    border-color: #e0dcef;
+}
+
+#book-city .bc-task-icon {
+    font-size: 30px;
+    margin-bottom: 9px;
+}
+
+#book-city .bc-task h3 {
+    font-family: 'Playfair Display', Georgia, serif;
     font-size: 23px;
-    line-height: 1.3;
-    color: var(--gold);
-    margin: 0 0 9px;
+    color: #3d726a;
+    margin: 0 0 12px;
 }
 
-#fairy-bird .material p {
+#book-city .bc-task.development h3 {
+    color: #bd755f;
+}
+
+#book-city .bc-task.upbringing h3 {
+    color: #77709e;
+}
+
+#book-city .bc-task p {
+    color: #596a6d;
+    font-size: 15px;
+    line-height: 1.85;
+    margin: 0;
+}
+
+#book-city .bc-task.education {
+    grid-column: 1/-1;
+}
+
+/* ==================================
+   МАТЕРИАЛЫ
+================================== */
+
+#book-city .bc-materials {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 16px;
+}
+
+#book-city .bc-material {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 22px;
+    border-radius: 15px;
+    background: white;
+    border: 1px solid #eee9dc;
+    transition: transform .3s ease;
+}
+
+#book-city .bc-material:hover {
+    transform: translateY(-3px);
+}
+
+#book-city .bc-material-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 49px;
+    height: 49px;
+    border-radius: 14px;
+    background: var(--yellow-light);
+    font-size: 25px;
+}
+
+#book-city .bc-material:nth-child(2) .bc-material-icon {
+    background: var(--coral-light);
+}
+
+#book-city .bc-material:nth-child(3) .bc-material-icon {
+    background: var(--lavender);
+}
+
+#book-city .bc-material:nth-child(4) .bc-material-icon {
+    background: var(--mint);
+}
+
+#book-city .bc-material h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 20px;
+    line-height: 1.35;
+    color: #477a72;
+    margin: 0 0 7px;
+}
+
+#book-city .bc-material p {
     font-size: 14px;
     line-height: 1.8;
     color: var(--muted);
+    margin: 0;
 }
 
-/* ХОД ЗАНЯТИЯ */
+/* ==================================
+   СЛОВАРНАЯ РАБОТА
+================================== */
 
-#fairy-bird .story {
+#book-city .bc-words {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+#book-city .bc-word {
+    padding: 12px 20px;
+    border-radius: 30px;
+    background: #edf5ef;
+    border: 1px solid #d9e8dc;
+    color: #47786c;
+    font-weight: 800;
+    font-size: 15px;
+}
+
+#book-city .bc-word:nth-child(2) {
+    background: #fff0e8;
+    border-color: #f5ded1;
+    color: #b87560;
+}
+
+#book-city .bc-word:nth-child(3) {
+    background: #f1eef9;
+    border-color: #e2dcef;
+    color: #78719a;
+}
+
+/* ==================================
+   ХОД ЗАНЯТИЯ
+================================== */
+
+#book-city .bc-intro-story {
+    padding: 23px 27px;
+    border-radius: 15px;
+    background: linear-gradient(120deg,#edf5ed,#fff4df);
+    border: 1px solid #e6e9d8;
+    color: #5b6d68;
+    margin-bottom: 25px;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 20px;
+    line-height: 1.7;
+}
+
+#book-city .bc-story {
     position: relative;
-    padding-left: 32px;
+    padding-left: 35px;
 }
 
-#fairy-bird .story::before {
+#book-city .bc-story::before {
     content: "";
     position: absolute;
-    left: 7px;
     top: 10px;
     bottom: 10px;
-    width: 1px;
-    background: linear-gradient(transparent,var(--gold),transparent);
+    left: 9px;
+    width: 2px;
+    background: linear-gradient(to bottom,#8dc3a4,#e8bd74,#e9a08c,#a69bc9);
+    border-radius: 5px;
 }
 
-#fairy-bird .step {
+#book-city .bc-chapter {
     position: relative;
-    margin-bottom: 25px;
-    padding: 25px 28px;
-    background: rgba(255,255,255,.045);
-    border: 1px solid rgba(220,184,117,.15);
-    border-radius: 12px;
-    transition: background .3s ease, border-color .3s ease, transform .3s ease;
+    margin-bottom: 27px;
+    padding: 27px 30px;
+    background: white;
+    border: 1px solid #eee9dc;
+    border-radius: 17px;
+    box-shadow: 0 8px 25px rgba(67,83,70,.055);
+    transition: transform .35s ease, box-shadow .35s ease;
 }
 
-#fairy-bird .step::before {
+#book-city .bc-chapter:hover {
+    transform: translateX(4px);
+    box-shadow: 0 12px 30px rgba(67,83,70,.09);
+}
+
+#book-city .bc-chapter::before {
     content: "✦";
     position: absolute;
-    left: -33px;
-    top: 26px;
-    color: var(--gold);
+    left: -36px;
+    top: 30px;
+    width: 23px;
+    height: 23px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #fff5dc;
+    color: #d3a44f;
     font-size: 17px;
 }
 
-#fairy-bird .step:hover {
-    background: rgba(255,255,255,.07);
-    border-color: rgba(220,184,117,.4);
-    transform: translateX(3px);
+#book-city .bc-chapter-head {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 19px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #f0eee5;
 }
 
-#fairy-bird .step h3 {
-    font-family: 'Cormorant Garamond', Georgia, serif;
+#book-city .bc-chapter-icon {
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    background: var(--mint);
     font-size: 27px;
-    line-height: 1.3;
-    color: var(--gold-light);
-    margin: 0 0 17px;
 }
 
-#fairy-bird .step p {
-    color: var(--text);
+#book-city .bc-chapter:nth-child(2) .bc-chapter-icon {
+    background: var(--coral-light);
+}
+
+#book-city .bc-chapter:nth-child(3) .bc-chapter-icon {
+    background: var(--yellow-light);
+}
+
+#book-city .bc-chapter:nth-child(4) .bc-chapter-icon {
+    background: var(--lavender);
+}
+
+#book-city .bc-chapter:nth-child(5) .bc-chapter-icon {
+    background: #e2f0ed;
+}
+
+#book-city .bc-chapter-head h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 25px;
+    line-height: 1.3;
+    color: #42766d;
+    margin: 0;
+}
+
+#book-city .bc-chapter p {
     font-size: 15px;
+    line-height: 1.9;
+    color: #536368;
+}
+
+#book-city .bc-dialogue {
+    position: relative;
+    padding: 16px 20px;
+    margin: 18px 0;
+    border-radius: 0 12px 12px 0;
+    border-left: 4px solid var(--coral);
+    background: #fff5ee;
+    color: #805c50;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+#book-city .bc-dialogue strong {
+    color: #ad6d59;
+}
+
+#book-city .bc-poem {
+    max-width: 620px;
+    margin: 23px auto;
+    padding: 24px 20px;
+    text-align: center;
+    border-radius: 13px;
+    background: linear-gradient(130deg,#fff3db,#fff9ec);
+    border: 1px solid #f1e2c3;
+    color: #806b50;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 19px;
     line-height: 1.9;
 }
 
-#fairy-bird .verse {
-    padding: 22px 18px;
-    margin: 22px auto;
-    max-width: 590px;
+#book-city .bc-task-title {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin: 15px 0 14px;
+    padding: 9px 16px;
+    border-radius: 9px;
+    background: #e7f2eb;
+    color: #38796b;
+    font-weight: 800;
+    font-size: 15px;
+}
+
+#book-city .bc-chapter:nth-child(3) .bc-task-title {
+    background: #fff0e9;
+    color: #b46e5c;
+}
+
+#book-city .bc-chapter:nth-child(4) .bc-task-title {
+    background: #fff3d8;
+    color: #987638;
+}
+
+#book-city .bc-chapter:nth-child(5) .bc-task-title {
+    background: #efebf8;
+    color: #77709c;
+}
+
+/* ==================================
+   ИНТЕРАКТИВНЫЙ БЛОК ИСПЫТАНИЙ
+================================== */
+
+#book-city .bc-progress-card {
+    padding: 25px;
+    border-radius: 17px;
+    background: linear-gradient(120deg,#eaf5ed,#fff5e3);
+    border: 1px solid #e3e9d9;
+    margin-bottom: 30px;
+}
+
+#book-city .bc-progress-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+#book-city .bc-progress-top strong {
+    color: #47766c;
+    font-size: 15px;
+}
+
+#book-city .bc-progress-count {
+    color: #8d795b;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+#book-city .bc-progress-track {
+    width: 100%;
+    height: 9px;
+    border-radius: 20px;
+    background: rgba(83,126,104,.14);
+    overflow: hidden;
+}
+
+#book-city .bc-progress-fill {
+    width: 0;
+    height: 100%;
+    border-radius: 20px;
+    background: linear-gradient(90deg,#6eaf8c,#e9bd64);
+    transition: width .5s ease;
+}
+
+#book-city .bc-progress-hint {
+    margin: 12px 0 0;
+    color: #78877b;
+    font-size: 12px;
+}
+
+/* ==================================
+   ПРЕДЛОЖЕНИЕ И ФИНАЛ
+================================== */
+
+#book-city .bc-final {
+    position: relative;
+    padding: 45px 28px;
     text-align: center;
-    font-family: 'Marck Script', cursive;
-    font-size: 25px;
-    line-height: 1.7;
-    color: #f1dfb8;
-    background: rgba(220,184,117,.07);
-    border-top: 1px solid rgba(220,184,117,.3);
-    border-bottom: 1px solid rgba(220,184,117,.3);
+    border-radius: 20px;
+    background: linear-gradient(135deg,#e5f1e7,#fff0d9 60%,#f9e3da);
+    border: 1px solid #e9e5d7;
+    overflow: hidden;
 }
 
-#fairy-bird .dialogue {
-    padding: 13px 18px;
-    margin: 17px 0;
-    color: #f0dfb9;
-    font-family: 'Cormorant Garamond', Georgia, serif;
-    font-size: 22px;
-    line-height: 1.6;
-    border-left: 2px solid var(--gold);
-    background: rgba(220,184,117,.045);
-    border-radius: 0 8px 8px 0;
+#book-city .bc-final-icon {
+    font-size: 48px;
+    margin-bottom: 10px;
+    animation: bc-book-float 4s ease-in-out infinite;
 }
 
-/* ЗАКЛЮЧЕНИЕ */
+#book-city .bc-final h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(28px,5vw,39px);
+    color: #39766e;
+    margin: 0 0 15px;
+}
 
-#fairy-bird .conclusion {
+#book-city .bc-final p {
+    max-width: 720px;
+    margin: 0 auto 15px;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 20px;
+    line-height: 1.75;
+    color: #60716d;
+}
+
+#book-city .bc-final .bc-poem {
+    background: rgba(255,255,255,.55);
+    border-color: rgba(255,255,255,.7);
+}
+
+#book-city .bc-award {
+    display: inline-block;
+    padding: 12px 23px;
+    border-radius: 30px;
+    background: #fff;
+    color: #9b7650;
+    font-weight: 800;
+    border: 1px solid #ead8b4;
+}
+
+/* ==================================
+   ФУТЕР И КНОПКА
+================================== */
+
+#book-city .bc-footer {
     text-align: center;
-    padding: 50px 20px;
-    border-top: 1px solid rgba(220,184,117,.25);
-    background: radial-gradient(ellipse at center,rgba(226,177,91,.12),transparent 75%);
+    padding: 26px 15px;
+    color: #84938a;
+    font-size: 11px;
+    letter-spacing: 2px;
 }
 
-#fairy-bird .conclusion h2 {
-    font-family: 'Cormorant Garamond', Georgia, serif;
-    font-size: clamp(29px, 5vw, 39px);
-    color: var(--gold-light);
-    margin: 0 0 14px;
-}
-
-#fairy-bird .conclusion p {
-    max-width: 680px;
-    margin: auto;
-    font-family: 'Cormorant Garamond', Georgia, serif;
-    font-size: 23px;
-    line-height: 1.65;
-}
-
-#fairy-bird .footer {
-    text-align: center;
-    padding: 20px;
-    color: rgba(255,244,220,.45);
-    font-size: 10px;
-    letter-spacing: 3px;
-}
-
-/* ПОЯВЛЕНИЕ ПРИ ПРОКРУТКЕ */
-
-#fairy-bird .reveal {
-    opacity: 0;
-    transform: translateY(20px);
-    transition: opacity .7s ease, transform .7s ease;
-}
-
-#fairy-bird .reveal.show {
-    opacity: 1;
-    transform: translateY(0);
-}
-
-#fairy-bird .to-top {
+#book-city .bc-top {
     position: fixed;
     right: 20px;
     bottom: 20px;
-    z-index: 99;
-    width: 44px;
-    height: 44px;
+    z-index: 999;
+    width: 46px;
+    height: 46px;
+    border: none;
     border-radius: 50%;
-    border: 1px solid var(--gold);
-    background: #172c36;
-    color: var(--gold-light);
-    font-size: 21px;
+    background: #4b9991;
+    color: white;
+    font-size: 22px;
+    box-shadow: 0 5px 16px rgba(50,118,111,.25);
     cursor: pointer;
     opacity: 0;
     pointer-events: none;
-    transition: opacity .3s;
+    transition: opacity .3s, transform .3s;
 }
 
-#fairy-bird .to-top.visible {
+#book-city .bc-top.visible {
     opacity: 1;
     pointer-events: auto;
 }
 
-@media(max-width:600px) {
-    #fairy-bird {
+#book-city .bc-top:hover {
+    transform: translateY(-4px);
+}
+
+/* ==================================
+   ПОЯВЛЕНИЕ ПРИ ПРОКРУТКЕ
+================================== */
+
+#book-city .bc-reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity .75s ease, transform .75s ease;
+}
+
+#book-city .bc-reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#book-city .bc-chapter.bc-reveal:nth-child(2) { transition-delay: .08s; }
+#book-city .bc-chapter.bc-reveal:nth-child(3) { transition-delay: .13s; }
+
+@media(max-width:700px) {
+
+    #book-city {
         font-size: 15px;
         line-height: 1.8;
     }
 
-    #fairy-bird .hero {
-        padding: 55px 15px;
-    }
-
-    #fairy-bird .container {
+    #book-city .bc-container {
         width: calc(100% - 30px);
     }
 
-    #fairy-bird .content {
-        padding-top: 38px;
+    #book-city .bc-hero {
+        padding: 55px 15px 45px;
     }
 
-    #fairy-bird .card {
-        padding: 20px;
+    #book-city .bc-main {
+        padding: 40px 0;
     }
 
-    #fairy-bird .materials {
+    #book-city .bc-section {
+        margin-bottom: 40px;
+    }
+
+    #book-city .bc-tasks {
         grid-template-columns: 1fr;
     }
 
-    #fairy-bird .step {
-        padding: 20px;
+    #book-city .bc-task.education {
+        grid-column: auto;
     }
 
-    #fairy-bird .story {
+    #book-city .bc-materials {
+        grid-template-columns: 1fr;
+    }
+
+    #book-city .bc-card {
+        padding: 21px;
+    }
+
+    #book-city .bc-chapter {
+        padding: 21px;
+    }
+
+    #book-city .bc-story {
         padding-left: 25px;
     }
 
-    #fairy-bird .step::before {
-        left: -26px;
+    #book-city .bc-chapter::before {
+        left: -29px;
     }
 
-    #fairy-bird .step p {
+    #book-city .bc-chapter-head h3 {
+        font-size: 22px;
+    }
+
+    #book-city .bc-chapter p {
         font-size: 14px;
     }
 
-    #fairy-bird .verse {
-        font-size: 22px;
+    #book-city .bc-dialogue {
+        font-size: 14px;
+        padding: 14px;
     }
 
-    #fairy-bird .dialogue {
-        font-size: 20px;
+    #book-city .bc-poem {
+        font-size: 17px;
+        padding: 19px 12px;
     }
 
-    #fairy-bird .purpose {
-        font-size: 22px;
+    #book-city .bc-progress-card {
+        padding: 19px;
+    }
+
+    #book-city .bc-final {
+        padding: 32px 18px;
+    }
+
+    #book-city .bc-final p {
+        font-size: 18px;
     }
 }
 
 @media(prefers-reduced-motion: reduce) {
-    #fairy-bird *,
-    #fairy-bird *::before {
+    #book-city *,
+    #book-city *::before,
+    #book-city *::after {
         animation: none !important;
         transition: none !important;
     }
 
-    #fairy-bird .reveal {
+    #book-city .bc-reveal {
         opacity: 1;
         transform: none;
     }
@@ -474,177 +863,242 @@
 
 <body style="margin:0">
 
-<article id="fairy-bird">
+<article id="book-city">
 
-<div class="particles" aria-hidden="true"></div>
+<div class="bc-particles" aria-hidden="true"></div>
 
-<!-- ОБЛОЖКА -->
+<!-- ==================================
+     ОБЛОЖКА
+================================== -->
 
-<header class="hero">
-<div class="container">
+<header class="bc-hero">
 
-    <div class="eyebrow">
-        Художественно-эстетическое развитие · Аппликация
+<div class="bc-container">
+
+    <div class="bc-label">
+        ✦ Непосредственная образовательная деятельность
     </div>
 
-    <h1>Сказочная птица</h1>
+    <h1>Книжкины именины</h1>
 
-    <div class="subtitle">
-        Путешествие в мир творчества и волшебства
+    <div class="bc-hero-subtitle">
+        Большое путешествие в волшебный Книгоград
     </div>
 
-    <!-- Иллюстрация Жар-птицы -->
+    <!-- Иллюстрация открытой волшебной книги -->
 
-    <svg class="bird" viewBox="0 0 300 260"
+    <svg class="bc-book-art" viewBox="0 0 500 350"
          xmlns="http://www.w3.org/2000/svg"
-         fill="none" role="img" aria-label="Золотая сказочная птица">
+         role="img" aria-label="Открытая волшебная книга со сказочными героями">
 
         <defs>
-            <linearGradient id="birdGold" x1="0" y1="0" x2="1" y2="1">
-                <stop stop-color="#fff0b0"/>
-                <stop offset=".5" stop-color="#dba84e"/>
-                <stop offset="1" stop-color="#9d6835"/>
+            <linearGradient id="bookLeft" x1="0" y1="0" x2="1" y2="1">
+                <stop stop-color="#fffef0"/>
+                <stop offset="1" stop-color="#dcebe0"/>
             </linearGradient>
-            <linearGradient id="birdFeather" x1="0" y1="0" x2="0" y2="1">
-                <stop stop-color="#ffdc83"/>
-                <stop offset="1" stop-color="#bc713f"/>
+
+            <linearGradient id="bookRight" x1="0" y1="0" x2="1" y2="1">
+                <stop stop-color="#fff7df"/>
+                <stop offset="1" stop-color="#f3d9b8"/>
+            </linearGradient>
+
+            <linearGradient id="bookCover" x1="0" y1="0" x2="0" y2="1">
+                <stop stop-color="#519c88"/>
+                <stop offset="1" stop-color="#327469"/>
+            </linearGradient>
+
+            <linearGradient id="bookGold" x1="0" y1="0" x2="1" y2="1">
+                <stop stop-color="#f9d98e"/>
+                <stop offset="1" stop-color="#d89e4b"/>
             </linearGradient>
         </defs>
 
-        <!-- Хвост -->
+        <!-- Звёздочки -->
 
-        <g stroke="url(#birdGold)" stroke-width="5" stroke-linecap="round">
-            <path d="M140 145 Q80 100 35 25 Q85 55 145 125"/>
-            <path d="M145 150 Q75 145 18 105 Q90 105 145 140"/>
-            <path d="M145 155 Q65 185 40 245 Q105 205 150 160"/>
-            <path d="M155 150 Q155 70 185 12 Q195 80 165 145"/>
-            <path d="M155 160 Q200 110 265 75 Q235 145 165 170"/>
-            <path d="M155 165 Q210 175 270 230 Q210 220 160 175"/>
+        <g fill="#e6b958">
+            <path d="M75 80 L82 97 L99 104 L82 111 L75 128 L68 111 L51 104 L68 97Z"/>
+            <path d="M410 58 L416 72 L430 78 L416 84 L410 98 L404 84 L390 78 L404 72Z"/>
+            <path d="M352 33 L356 43 L366 47 L356 51 L352 61 L348 51 L338 47 L348 43Z"/>
+            <circle cx="112" cy="50" r="5"/>
+            <circle cx="385" cy="137" r="5"/>
+            <circle cx="135" cy="144" r="4"/>
+            <circle cx="453" cy="120" r="4"/>
         </g>
 
-        <!-- Тело -->
+        <!-- Волшебные линии -->
 
-        <path d="M115 145 Q125 100 174 102 Q207 110 210 145
-                 Q205 180 170 188 Q125 185 115 145Z"
-              fill="url(#birdGold)" stroke="#ffe8a0" stroke-width="2"/>
-
-        <!-- Крыло -->
-
-        <path d="M145 135 Q170 65 235 58 Q215 105 185 151
-                 Q165 163 145 135Z"
-              fill="url(#birdFeather)" stroke="#ffe8a0" stroke-width="2"/>
-
-        <path d="M155 137 Q188 95 222 72
-                 M164 143 Q190 130 208 103
-                 M150 132 Q175 100 185 82"
-              stroke="#fff0ba" stroke-width="2"/>
-
-        <!-- Шея и голова -->
-
-        <path d="M185 116 Q205 72 191 48
-                 Q185 27 211 27 Q235 35 223 62
-                 Q217 85 210 113"
-              fill="url(#birdGold)" stroke="#ffe8a0" stroke-width="2"/>
-
-        <circle cx="211" cy="39" r="13" fill="url(#birdGold)"/>
-        <path d="M223 37 L247 43 L224 48Z" fill="#e5b55d"/>
-        <circle cx="215" cy="36" r="2.5" fill="#172c36"/>
-
-        <!-- Хохолок -->
-
-        <path d="M209 26 Q207 4 222 2 Q218 17 214 27
-                 M214 27 Q230 10 238 15 Q228 25 217 31"
-              stroke="#f7d58b" stroke-width="3"/>
-
-        <!-- Золотые искры -->
-
-        <g fill="#e8c77d">
-            <circle cx="80" cy="63" r="4"/>
-            <circle cx="45" cy="111" r="3"/>
-            <circle cx="83" cy="205" r="4"/>
-            <circle cx="188" cy="17" r="3"/>
-            <circle cx="256" cy="104" r="3"/>
-            <circle cx="242" cy="206" r="4"/>
+        <g stroke="#e5bb6e" stroke-width="2" fill="none" opacity=".8">
+            <path d="M130 75 Q110 50 126 32"/>
+            <path d="M382 100 Q407 83 430 101"/>
         </g>
 
-        <path d="M143 186 L133 208 L151 198 L166 211 L160 184"
-              fill="#dba84e"/>
+        <!-- Обложка -->
+
+        <path d="M64 202 Q152 155 250 210 L250 313 Q151 266 64 310Z"
+              fill="url(#bookCover)" stroke="#326e66" stroke-width="5"/>
+
+        <path d="M436 202 Q348 155 250 210 L250 313 Q349 266 436 310Z"
+              fill="#397f72" stroke="#326e66" stroke-width="5"/>
+
+        <!-- Страницы -->
+
+        <path d="M75 182 Q160 135 250 194 L250 295 Q158 245 75 293Z"
+              fill="url(#bookLeft)" stroke="#c7d7c8" stroke-width="2"/>
+
+        <path d="M425 182 Q340 135 250 194 L250 295 Q342 245 425 293Z"
+              fill="url(#bookRight)" stroke="#e0cba6" stroke-width="2"/>
+
+        <!-- Линии страниц -->
+
+        <g stroke="#b8cdbb" stroke-width="2" opacity=".7">
+            <path d="M105 203 Q170 173 229 207"/>
+            <path d="M104 220 Q170 190 229 224"/>
+            <path d="M105 237 Q170 207 229 241"/>
+            <path d="M106 254 Q170 224 229 258"/>
+        </g>
+
+        <g stroke="#d7b98e" stroke-width="2" opacity=".7">
+            <path d="M272 207 Q340 173 395 203"/>
+            <path d="M272 224 Q340 190 395 220"/>
+            <path d="M272 241 Q340 207 395 237"/>
+            <path d="M272 258 Q340 224 394 254"/>
+        </g>
+
+        <!-- Сказочный домик -->
+
+        <path d="M300 180 L350 135 L400 180Z"
+              fill="#e58c78"/>
+
+        <rect x="311" y="180" width="78" height="58" rx="4"
+              fill="#f3c779"/>
+
+        <rect x="342" y="201" width="20" height="37" rx="9"
+              fill="#9c7658"/>
+
+        <rect x="320" y="190" width="13" height="13" rx="3"
+              fill="#fef8dc"/>
+
+        <rect x="371" y="190" width="13" height="13" rx="3"
+              fill="#fef8dc"/>
+
+        <!-- Сказочная звезда -->
+
+        <path d="M250 45 L263 80 L300 81 L271 104 L282 140
+                 L250 119 L218 140 L229 104 L200 81 L237 80Z"
+              fill="url(#bookGold)" stroke="#d99d4e" stroke-width="2"/>
+
+        <circle cx="250" cy="94" r="12" fill="#fff3c8"/>
+
+        <!-- Маленькая книжка слева -->
+
+        <path d="M95 143 Q118 132 140 146 L140 174 Q117 160 95 174Z"
+              fill="#e78c79" stroke="#bc6f61" stroke-width="2"/>
+
+        <path d="M140 146 Q162 132 185 143 L185 174 Q162 160 140 174Z"
+              fill="#f1c96e" stroke="#bc9851" stroke-width="2"/>
+
+        <path d="M140 146 L140 174" stroke="#b77c55" stroke-width="2"/>
+
+        <!-- Корешок -->
+
+        <path d="M250 194 Q247 252 250 295"
+              stroke="#b28b52" stroke-width="3"/>
+
+        <!-- Декоративные цветочки -->
+
+        <g fill="#e78c79">
+            <circle cx="161" cy="278" r="6"/>
+            <circle cx="151" cy="278" r="5"/>
+            <circle cx="156" cy="268" r="5"/>
+            <circle cx="156" cy="288" r="5"/>
+        </g>
+
+        <g fill="#e8bd64">
+            <circle cx="370" cy="277" r="5"/>
+            <circle cx="360" cy="277" r="5"/>
+            <circle cx="365" cy="267" r="5"/>
+            <circle cx="365" cy="287" r="5"/>
+        </g>
 
     </svg>
 
-    <div class="ornament">✧ ❈ ✧</div>
+    <div class="bc-decoration">✦ ❀ ✦ ❀ ✦</div>
 
-    <p class="hero-description">
-        В мире сказок живут удивительные птицы.
-        Они приносят людям свет, счастье и вдохновение.
-        Сегодня мы отправимся в творческое путешествие,
-        чтобы создать собственную волшебную птицу
-        из разноцветной бумаги!
+    <p class="bc-hero-description">
+        Однажды книги пригласили ребят в удивительный город,
+        где живут любимые сказочные герои, происходят чудеса
+        и ждут интересные испытания. Чтобы попасть в Книгоград,
+        нужно проявить смекалку, дружбу и любовь к чтению!
     </p>
 
 </div>
+
 </header>
 
 
-<main class="container content">
+<!-- ==================================
+     ОСНОВНАЯ ЧАСТЬ
+================================== -->
 
-    <!-- ЦЕЛЬ -->
+<main class="bc-container bc-main">
 
-    <section class="section reveal">
 
-        <div class="section-heading">
-            <span class="section-number">01</span>
-            <h2>Цель занятия</h2>
+    <!-- ПРОГРАММНЫЕ ЗАДАЧИ -->
+
+    <section class="bc-section bc-reveal">
+
+        <div class="bc-section-title">
+            <span class="bc-section-number">01</span>
+            <h2>Программные задачи</h2>
         </div>
 
-        <div class="card">
-            <p class="purpose">
-                Научить детей выполнять аппликацию по образцу,
-                используя цветную бумагу разных цветов.
-                Формировать интерес к данному виду творческой деятельности.
-            </p>
-        </div>
+        <div class="bc-tasks">
 
-    </section>
+            <div class="bc-task education">
 
+                <div class="bc-task-icon">📚</div>
 
-    <!-- ЗАДАЧИ -->
+                <h3>Образовательные</h3>
 
-    <section class="section reveal">
-
-        <div class="section-heading">
-            <span class="section-number">02</span>
-            <h2>Задачи занятия</h2>
-        </div>
-
-        <div class="card">
-
-            <div class="task">
-                <h3>✧ Образовательные</h3>
                 <p>
-                    Учить передавать образ сказочной птицы,
-                    подчёркивая её необычность и яркость.
-                    Учить украшать отдельные части и детали изображения.
-                    Закреплять умение вырезать части предмета
-                    разной формы и составлять из них целостное изображение.
+                    Продолжать совершенствовать монологическую
+                    и диалогическую формы речи; приобщать детей
+                    к русским народным сказкам, развивать связную речь,
+                    активизировать словарный запас детей.
                 </p>
+
+                <p>
+                    Продолжать формировать умение определять первый
+                    звук в слове, находить слова с твёрдыми
+                    и мягкими согласными звуками.
+                </p>
+
             </div>
 
-            <div class="task">
-                <h3>✧ Развивающие</h3>
+            <div class="bc-task development">
+
+                <div class="bc-task-icon">🌟</div>
+
+                <h3>Развивающие</h3>
+
                 <p>
-                    Развивать воображение, активность, творческие
-                    способности и внимание детей.
+                    Продолжать совершенствовать художественно-речевые
+                    исполнительские навыки детей.
                 </p>
+
             </div>
 
-            <div class="task">
-                <h3>✧ Воспитательные</h3>
+            <div class="bc-task upbringing">
+
+                <div class="bc-task-icon">💛</div>
+
+                <h3>Воспитательные</h3>
+
                 <p>
-                    Воспитывать аккуратность, усидчивость,
-                    уважение и интерес к культуре русского народа
-                    и народов мира.
+                    Воспитывать доброжелательность, готовность
+                    прийти на помощь сверстникам и отзывчивость.
                 </p>
+
             </div>
 
         </div>
@@ -654,54 +1108,68 @@
 
     <!-- МАТЕРИАЛЫ -->
 
-    <section class="section reveal">
+    <section class="bc-section bc-reveal">
 
-        <div class="section-heading">
-            <span class="section-number">03</span>
+        <div class="bc-section-title">
+            <span class="bc-section-number">02</span>
             <h2>Материалы и оборудование</h2>
         </div>
 
-        <div class="materials">
+        <div class="bc-materials">
 
-            <div class="material">
-                <div class="material-icon">🪶</div>
-                <h3>Наглядные материалы</h3>
-                <p>
-                    Образец аппликации «Сказочная птица»,
-                    иллюстрации с изображениями птиц,
-                    иллюстрации к сказкам «Конёк-Горбунок»,
-                    «Жар-птица и Василиса-царевна»,
-                    «Иван-Царевич и Серый волк».
-                </p>
+            <div class="bc-material">
+
+                <div class="bc-material-icon">✉️</div>
+
+                <div>
+                    <h3>Приглашение</h3>
+                    <p>
+                        Приглашение с заданиями для путешествия
+                        в сказочный Книгоград.
+                    </p>
+                </div>
+
             </div>
 
-            <div class="material">
-                <div class="material-icon">🎨</div>
-                <h3>Материалы для творчества</h3>
-                <p>
-                    Цветной картон, полоски цветной бумаги,
-                    клей, ножницы, салфетка.
-                </p>
+            <div class="bc-material">
+
+                <div class="bc-material-icon">🕰️</div>
+
+                <div>
+                    <h3>Дидактическая игра</h3>
+                    <p>
+                        Игра «Умные часы».
+                    </p>
+                </div>
+
             </div>
 
-            <div class="material">
-                <div class="material-icon">🎵</div>
-                <h3>Музыкальное сопровождение</h3>
-                <p>
-                    Аудиозаписи «Голоса птиц» и «Звуки леса».
-                </p>
+            <div class="bc-material">
+
+                <div class="bc-material-icon">🗝️</div>
+
+                <div>
+                    <h3>Игровое оборудование</h3>
+                    <p>
+                        Дорожка, сундук с персонажами театра
+                        би-ба-бо, картинки по сказкам.
+                    </p>
+                </div>
+
             </div>
 
-            <div class="material">
-                <div class="material-icon">📚</div>
-                <h3>Предварительная работа</h3>
-                <p>
-                    Чтение русских народных сказок
-                    «Жар-птица и Василиса-царевна»,
-                    «Конёк-Горбунок» и других произведений.
-                    Рассматривание иллюстраций.
-                    Лепка и рисование на тему «Сказочная птица».
-                </p>
+            <div class="bc-material">
+
+                <div class="bc-material-icon">🎨</div>
+
+                <div>
+                    <h3>Детские работы</h3>
+                    <p>
+                        Альбом с рисунками детей,
+                        выставка книг.
+                    </p>
+                </div>
+
             </div>
 
         </div>
@@ -709,246 +1177,508 @@
     </section>
 
 
-    <!-- ХОД ЗАНЯТИЯ -->
+    <!-- ПРЕДВАРИТЕЛЬНАЯ РАБОТА -->
 
-    <section class="section reveal">
+    <section class="bc-section bc-reveal">
 
-        <div class="section-heading">
-            <span class="section-number">04</span>
-            <h2>Ход занятия</h2>
+        <div class="bc-section-title">
+            <span class="bc-section-number">03</span>
+            <h2>Предварительная работа</h2>
         </div>
 
-        <div class="story">
+        <div class="bc-card bc-card-accent">
 
-            <!-- ЭТАП 1 -->
+            <p>
+                Чтение сказок, рассматривание иллюстраций,
+                рисование сказочных героев, заучивание отрывков
+                из сказочных произведений.
+            </p>
 
-            <div class="step">
+            <p style="margin-bottom:0">
+                <strong>Словарная работа:</strong>
+            </p>
 
-                <h3>В гостях у сказки</h3>
-
-                <p>
-                    Под звуки утреннего леса, где солнечные лучи
-                    нежно касаются листьев деревьев, словно приглашая
-                    в мир фантазий и чудес, начинается наше занятие.
-                    Воспитатель встречает детей с теплотой
-                    и загадочностью:
-                </p>
-
-                <div class="verse">
-                    Тише, дети, не шумите,<br>
-                    Нашу сказку не спугните.<br>
-                    Здесь случаются чудеса.<br>
-                    Сказка спряталась пока!<br>
-                    Но не печальтесь, улыбнитесь —<br>
-                    Сказка дарит нам сюрприз!
-                </div>
-
-                <p>
-                    Ребята с любопытством прислушиваются, ведь каждый
-                    из них знает, что сказка всегда приносит радость
-                    и неожиданные открытия.
-                </p>
-
-                <div class="dialogue">
-                    — Друзья мои, любите ли вы сказки?
-                    Я уверена, что да! Но скажите мне,
-                    насколько хорошо вы их знаете?
-                </div>
-
-                <p>
-                    Дети с воодушевлением начинают вспоминать
-                    знакомые сказочные строки:
-                </p>
-
-                <div class="dialogue">
-                    «Долго ли, коротко ли…»<br>
-                    «У Лукоморья дуб зелёный…»<br>
-                    «Давно это было…»<br>
-                    «И я там был. Мёд-пиво пил…»<br>
-                    «Жили-были…»
-                </div>
-
-                <p>
-                    Воспитатель с радостью слушает ответы детей,
-                    понимая, сколько удивительных историй уже
-                    стало частью их маленьких сердец.
-                </p>
-
+            <div class="bc-words" style="margin-top:12px">
+                <span class="bc-word">Бабулечка-Ягулечка</span>
+                <span class="bc-word">Обернись</span>
+                <span class="bc-word">Очутись</span>
             </div>
 
+        </div>
 
-            <!-- ЭТАП 2 -->
+    </section>
 
-            <div class="step">
 
-                <h3>Знакомство со сказочной птицей</h3>
+    <!-- ХОД ДЕЯТЕЛЬНОСТИ -->
 
-                <div class="dialogue">
-                    — Отлично справились! И теперь, когда наши сердца
-                    наполнены сказками, давайте вспомним тех,
-                    кто особенно близок сердцам наших предков, —
-                    Жар-птицу!
+    <section class="bc-section bc-reveal">
+
+        <div class="bc-section-title">
+            <span class="bc-section-number">04</span>
+            <h2>Ход деятельности</h2>
+        </div>
+
+
+        <!-- ПРИВЕТСТВИЕ -->
+
+        <div class="bc-intro-story">
+            🌷 Путешествие начинается с улыбки и дружеского приветствия!
+        </div>
+
+        <div class="bc-story">
+
+            <div class="bc-chapter bc-reveal">
+
+                <div class="bc-chapter-head">
+
+                    <div class="bc-chapter-icon">🤝</div>
+
+                    <h3>Приветствие «Здравствуй, друг!»</h3>
+
                 </div>
 
                 <p>
-                    Дети оживлённо называют сказки, в которых
-                    сияющая птица занимает особое место.
+                    Дети становятся друг напротив друга
+                    и выполняют движения по тексту приветствия.
                 </p>
 
-                <div class="dialogue">
-                    — Тема сегодняшнего занятия —
-                    «Сказочная птица»!
-                </div>
-
-                <p>
-                    Воспитатель предлагает детям создать своего
-                    собственного волшебного крылатого друга,
-                    но прежде приглашает их взглянуть на удивительную
-                    поляну, где собрались самые разнообразные птицы.
-                </p>
-
-                <p>
-                    Издревле образы птиц занимали особое место
-                    в сказаниях и преданиях народов мира.
-                    Их наделяли волшебными способностями,
-                    считали символами счастья, света и удачи.
-                    Птицы словно посланники небес летели сквозь века,
-                    оставляя свой след в легендах и мифах.
-                </p>
-
-                <div class="dialogue">
-                    — В далёкие времена наши предки очень любили
-                    изображать этих прекрасных созданий, наделяя
-                    их невероятными способностями. Они вышивали
-                    птиц на полотенцах и одежде, украшали ими
-                    предметы быта. Почему же так привлекал людей
-                    этот образ? Что отличает сказочных птиц от настоящих?
-                </div>
-
-                <p>
-                    Дети делятся своими мыслями, рассказывают
-                    о ярких красках, причудливых формах крыльев
-                    и хвостов, необыкновенных хохолках.
-                </p>
-
-                <p>
-                    И хотя каждая сказочная птица уникальна,
-                    все они имеют общие черты: голову, туловище,
-                    крылья, хвост и перья.
-                </p>
-
-            </div>
-
-
-            <!-- ЭТАП 3 -->
-
-            <div class="step">
-
-                <h3>Мастерская волшебства</h3>
-
-                <div class="dialogue">
-                    — Посмотрите, как можно создать такую птичку
-                    из простых геометрических форм, — говорит
-                    воспитатель, беря в руки ножницы.
-                </div>
-
-                <p>
-                    Воспитатель демонстрирует, как из квадрата,
-                    прямоугольника и других геометрических фигур
-                    можно вырезать детали для изображения птицы.
-                </p>
-
-                <div class="dialogue">
-                    — Как вырезать круг, овал, треугольник?
-                </div>
-
-                <p>
-                    — спрашивает воспитатель, предоставляя детям
-                    возможность проявить свои знания и умения.
-                </p>
-
-                <p>
-                    А затем наступает момент волшебства:
-                    на бумаге появляются силуэты птиц, которые
-                    постепенно обретают жизнь благодаря ярким цветам
-                    и необычным узорам.
-                </p>
-
-                <p>
-                    Хвосты становятся настоящим украшением,
-                    ведь именно они придают каждой птичке
-                    её неповторимый сказочный образ.
-                </p>
-
-                <div class="dialogue">
-                    — Ваша сказочная птица должна быть уникальной!
-                    Чем более необычной и интересной она получится,
-                    тем больше радости и восхищения вызовет!
+                <div class="bc-poem">
+                    Здравствуй, друг!
+                    <br><small>(здороваются за руку)</small>
+                    <br><br>
+                    Как ты тут?
+                    <br><small>(похлопывают друг друга по плечу)</small>
+                    <br><br>
+                    Где ты был?
+                    <br><small>(теребят друг друга за ушко)</small>
+                    <br><br>
+                    Я скучал!
+                    <br><small>(складывают руки на груди в области сердца)</small>
+                    <br><br>
+                    Ты пришёл!
+                    <br><small>(разводят руки в стороны)</small>
+                    <br><br>
+                    Хорошо!
+                    <br><small>(обнимаются)</small>
                 </div>
 
             </div>
 
 
-            <!-- ЭТАП 4 -->
+            <!-- ВВЕДЕНИЕ В ТЕМУ -->
 
-            <div class="step">
+            <div class="bc-chapter bc-reveal">
 
-                <h3>Минута творчества</h3>
+                <div class="bc-chapter-head">
 
-                <p>
-                    В тишине комнаты раздаются лишь шорох бумаги
-                    и лёгкий шелест ножниц. Каждый ребёнок погружён
-                    в своё маленькое чудо, создавая собственную
-                    сказочную историю.
-                </p>
+                    <div class="bc-chapter-icon">🏰</div>
 
-                <p>
-                    Яркие перья, необычные узоры, причудливые формы —
-                    каждая деталь становится частью неповторимого
-                    волшебного образа.
-                </p>
+                    <h3>Приглашение в книжный дом</h3>
 
-                <p>
-                    Дети самостоятельно подбирают цвета,
-                    располагают детали на картоне, составляют
-                    композицию и аккуратно приклеивают элементы.
-                </p>
+                </div>
 
-            </div>
-
-
-            <!-- ЭТАП 5 -->
-
-            <div class="step">
-
-                <h3>Парад сказочных птиц</h3>
-
-                <p>
-                    Когда все работы завершены, воспитатель обращает
-                    внимание детей на аккуратность исполнения,
-                    хвалит их за старание и приглашает полюбоваться
-                    результатами творчества.
-                </p>
-
-                <p>
-                    Стена украшена целым семейством волшебных птиц,
-                    каждая из которых готова отправиться
-                    в путешествие по страницам новых сказок.
-                </p>
-
-                <div class="dialogue">
-                    — Мы отлично потрудились сегодня!
-                    Ваши поделки просто восхитительны!
+                <div class="bc-dialogue">
+                    <strong>Воспитатель:</strong>
+                    Ребята, я сегодня приглашаю вас в книжкин дом.
+                    Кто знает, как его называют?
                 </div>
 
                 <p>
-                    Воспитатель подводит итоги занятия, отмечая
-                    старание, фантазию и творческую индивидуальность
-                    каждого ребёнка.
+                    Дети высказывают свои предположения.
+                </p>
+
+                <div class="bc-dialogue">
+                    <strong>Воспитатель:</strong>
+                    Правильно, ребята, это библиотека!
+                    Действительно, на полках в библиотеке живут книги.
+                    А в апреле отмечают Книжкины именины,
+                    или, другими словами, день рождения книг.
+                    Только Книжкины именины празднуют не один день,
+                    а целую неделю!
+                </div>
+
+                <p>
+                    Воспитатель приглашает детей послушать праздничное
+                    стихотворение.
+                </p>
+
+                <div class="bc-poem">
+                    Именины! Именины!<br>
+                    У Володи? Шуры? Нины?<br>
+                    У девчонок? У мальчишек?<br>
+                    Нет, у наших добрых книжек!<br><br>
+
+                    Посмотрите, сколько сразу<br>
+                    Собралось у нас гостей!<br>
+                    Именинник — «Теремок»,<br>
+                    «Мойдодыр» и «Колобок»,<br>
+                    И «Усатый-полосатый»,<br>
+                    И Максимка, и Гаврош.<br>
+                    Именинников, ребята,<br>
+                    Очень много — не сочтёшь!
+                </div>
+
+                <div class="bc-dialogue">
+                    <strong>Воспитатель:</strong>
+                    Ребята, имениннику принято дарить подарок.
+                    Я приготовила для книг альбом с вашими рисунками
+                    и положила его в нашей библиотеке.
+                    Давайте найдём его!
+                </div>
+
+                <p>
+                    Дети отвечают и вместе с воспитателем
+                    отправляются за альбомом.
+                </p>
+
+                <div class="bc-dialogue">
+                    <strong>Воспитатель:</strong>
+                    Ой, ребята, посмотрите! Здесь лежит приглашение
+                    в «Книгоград»!
+                </div>
+
+                <div class="bc-poem">
+                    Вас книжки в город пригласили.<br>
+                    Смекалку вы не позабыли?<br>
+                    Предупреждают вас заранее,<br>
+                    Что впереди ждут испытания!
+                </div>
+
+                <p>
+                    Воспитатель предлагает детям отправиться
+                    в путешествие и спрашивает, готовы ли они
+                    к предстоящим испытаниям.
                 </p>
 
             </div>
 
+
+            <!-- ИСПЫТАНИЕ 1 -->
+
+            <div class="bc-chapter bc-reveal">
+
+                <div class="bc-chapter-head">
+
+                    <div class="bc-chapter-icon">🧩</div>
+
+                    <h3>Первое испытание</h3>
+
+                </div>
+
+                <div class="bc-task-title">
+                    ✦ «Помогите сказочным героям»
+                </div>
+
+                <p>
+                    Детям предлагается найти второго героя
+                    из той же сказки.
+                </p>
+
+                <p>
+                    Каждый ребёнок берёт по одной карточке
+                    с изображением знакомого сказочного персонажа.
+                    Затем дети передвигаются по группе и ищут
+                    второго героя из этой же сказки.
+                </p>
+
+                <p>
+                    Найдя свою пару, дети берутся за руки
+                    и называют сказку, из которой взяты персонажи.
+                </p>
+
+                <div class="bc-dialogue">
+                    <strong>Воспитатель:</strong>
+                    Молодцы, ребята! Вы справились с первым испытанием.
+                    Давайте посмотрим следующее задание!
+                </div>
+
+            </div>
+
+
+            <!-- ИСПЫТАНИЕ 2 -->
+
+            <div class="bc-chapter bc-reveal">
+
+                <div class="bc-chapter-head">
+
+                    <div class="bc-chapter-icon">🔤</div>
+
+                    <h3>Второе испытание</h3>
+
+                </div>
+
+                <div class="bc-task-title">
+                    ✦ «Помогите найти братца»
+                </div>
+
+                <p>
+                    Один ребёнок выбирает любую картинку,
+                    называет изображённый предмет и ставит на неё
+                    две стрелки. Затем определяет первый звук
+                    в названии картинки и просит товарища
+                    найти «братца».
+                </p>
+
+                <p>
+                    Второй ребёнок ищет подходящее слово,
+                    переводит вторую стрелку, называет слово
+                    и определяет первый звук в нём.
+                </p>
+
+                <p>
+                    После этого дети меняются ролями:
+                    второй участник выбирает свою картинку
+                    и предлагает товарищу найти для неё «братца».
+                </p>
+
+                <div class="bc-dialogue">
+                    <strong>Воспитатель:</strong>
+                    Ребята, вы отлично справились и со вторым заданием!
+                </div>
+
+            </div>
+
+
+            <!-- ИСПЫТАНИЕ 3 -->
+
+            <div class="bc-chapter bc-reveal">
+
+                <div class="bc-chapter-head">
+
+                    <div class="bc-chapter-icon">🌲</div>
+
+                    <h3>Третье испытание</h3>
+
+                </div>
+
+                <div class="bc-task-title">
+                    ✦ «Помоги охотнику дойти до леса»
+                </div>
+
+                <p>
+                    Воспитатель рассказывает детям, что в лесу
+                    спрятан сундук. Отыскать его поможет охотник,
+                    но сначала необходимо помочь ему добраться до леса.
+                </p>
+
+                <p>
+                    Выбранный ребёнок становится охотником.
+                    Стоя на месте, он произносит:
+                </p>
+
+                <div class="bc-dialogue">
+                    «Я иду в лес на охоту, буду охотиться за…»
+                </div>
+
+                <p>
+                    Затем делает шаг вперёд и называет животное:
+                </p>
+
+                <div class="bc-poem">
+                    Первый шаг — за зайцем.<br>
+                    Второй шаг — за медведем.<br>
+                    Третий шаг — за волком.<br>
+                    Четвёртый шаг — за лисицей.<br>
+                    Пятый шаг — за барсуком…
+                </div>
+
+                <p>
+                    При каждом шаге охотник должен называть
+                    нового зверя. Повторять уже названных животных
+                    нельзя.
+                </p>
+
+                <p>
+                    Победителем считается тот, кто сможет дойти
+                    до леса, каждый раз называя новое животное.
+                </p>
+
+                <div class="bc-dialogue">
+                    <strong>Воспитатель:</strong>
+                    Молодцы, ребята! Вы справились и с этим заданием!
+                </div>
+
+            </div>
+
+
+            <!-- ИСПЫТАНИЕ 4 -->
+
+            <div class="bc-chapter bc-reveal">
+
+                <div class="bc-chapter-head">
+
+                    <div class="bc-chapter-icon">🎭</div>
+
+                    <h3>Четвёртое испытание</h3>
+
+                </div>
+
+                <div class="bc-task-title">
+                    ✦ «Сказка из сундучка»
+                </div>
+
+                <div class="bc-dialogue">
+                    <strong>Воспитатель:</strong>
+                    Ребята, сказочные персонажи очень долго спали
+                    в сундучке и забыли свои сказки.
+                    Давайте придумаем для них новую сказочную историю!
+                </div>
+
+                <p>
+                    Каждый ребёнок по очереди подходит к сундучку
+                    и достаёт одного сказочного персонажа.
+                </p>
+
+                <p>
+                    Первый участник начинает сказку и придумывает
+                    два предложения, связанных с выбранным героем.
+                </p>
+
+                <p>
+                    Следующий участник продолжает историю,
+                    вплетая в сюжет своего персонажа.
+                </p>
+
+                <p>
+                    Таким образом, каждый ребёнок вносит свой вклад
+                    в создание общей сказки. История постепенно
+                    становится всё интереснее и необычнее!
+                </p>
+
+                <div class="bc-dialogue">
+                    <strong>Воспитатель:</strong>
+                    Ребята, вы справились со всеми заданиями!
+                    Посмотрите, мы наконец-то добрались до Книгограда!
+                </div>
+
+            </div>
+
+
+            <!-- ПРИБЫТИЕ В КНИГОГРАД -->
+
+            <div class="bc-chapter bc-reveal">
+
+                <div class="bc-chapter-head">
+
+                    <div class="bc-chapter-icon">📖</div>
+
+                    <h3>Добро пожаловать в Книгоград!</h3>
+
+                </div>
+
+                <p>
+                    Книжки выстроились в ряд. Вокруг так много
+                    интересных и удивительных книг!
+                </p>
+
+                <p>
+                    Воспитатель предлагает детям остаться
+                    в этом сказочном городе и подружиться с книгами.
+                </p>
+
+                <div class="bc-poem">
+                    Дружно с книжками живём,<br>
+                    Их не пачкаем, не рвём.<br>
+                    Жить без них никак нельзя —<br>
+                    Книги — лучшие друзья!
+                </div>
+
+                <p>
+                    Воспитатель благодарит детей за участие,
+                    смекалку, старание и взаимопомощь.
+                </p>
+
+                <div class="bc-dialogue">
+                    <strong>Воспитатель:</strong>
+                    А за то, что вы справились со всеми заданиями,
+                    вас ждёт награда — интересная игра!
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ИНТЕРАКТИВНЫЙ ПРОГРЕСС -->
+
+    <section class="bc-section bc-reveal">
+
+        <div class="bc-section-title">
+            <span class="bc-section-number">05</span>
+            <h2>Все испытания пройдены!</h2>
+        </div>
+
+        <div class="bc-progress-card">
+
+            <div class="bc-progress-top">
+                <strong>Путешествие в Книгоград</strong>
+                <span class="bc-progress-count" id="bc-count">
+                    0 из 4
+                </span>
+            </div>
+
+            <div class="bc-progress-track">
+                <div class="bc-progress-fill" id="bc-progress"></div>
+            </div>
+
+            <p class="bc-progress-hint" id="bc-hint">
+                Впереди четыре увлекательных испытания!
+            </p>
+
+            <div style="display:flex;flex-wrap:wrap;gap:9px;margin-top:18px">
+
+                <button class="bc-check" data-step="1"
+                    style="border:0;border-radius:20px;padding:10px 15px;background:#fff;color:#47786c;font-family:inherit;font-weight:800;cursor:pointer">
+                    1. Герои
+                </button>
+
+                <button class="bc-check" data-step="2"
+                    style="border:0;border-radius:20px;padding:10px 15px;background:#fff;color:#47786c;font-family:inherit;font-weight:800;cursor:pointer">
+                    2. Звуки
+                </button>
+
+                <button class="bc-check" data-step="3"
+                    style="border:0;border-radius:20px;padding:10px 15px;background:#fff;color:#47786c;font-family:inherit;font-weight:800;cursor:pointer">
+                    3. Охотник
+                </button>
+
+                <button class="bc-check" data-step="4"
+                    style="border:0;border-radius:20px;padding:10px 15px;background:#fff;color:#47786c;font-family:inherit;font-weight:800;cursor:pointer">
+                    4. Сказка
+                </button>
+
+            </div>
+
+            <p class="bc-progress-hint">
+                Можно отмечать выполненные испытания.
+                Это интерактивный элемент страницы.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ФИНАЛЬНЫЙ БЛОК -->
+
+    <section class="bc-final bc-reveal">
+
+        <div class="bc-final-icon">📚</div>
+
+        <h2>Книги — лучшие друзья!</h2>
+
+        <p>
+            Книги открывают детям двери в удивительный мир
+            знаний, фантазии и приключений. Они учат дружить,
+            мечтать, помогать друг другу и верить в чудеса.
+        </p>
+
+        <div class="bc-decoration">✦ ❀ ✦</div>
+
+        <div class="bc-award">
+            До новых встреч в Книгограде!
         </div>
 
     </section>
@@ -956,62 +1686,56 @@
 </main>
 
 
-<!-- ЗАКЛЮЧЕНИЕ -->
+<!-- ==================================
+     ФУТЕР
+================================== -->
 
-<footer class="conclusion">
-
-    <div class="container">
-
-        <div class="ornament">✧ ❈ ✧</div>
-
-        <h2>У каждой птицы — своя сказка!</h2>
-
-        <p>
-            Пусть детская фантазия всегда будет крылатой,
-            творчество — ярким, а мир вокруг наполнен
-            красотой, добротой и настоящими чудесами!
-        </p>
-
-        <div class="ornament">✧ ❈ ✧</div>
-
+<footer class="bc-footer">
+    <div class="bc-container">
+        ✦ МИР ДЕТСТВА · МИР КНИГ · МИР ФАНТАЗИИ ✦
     </div>
-
 </footer>
 
-<div class="footer">
-    МИР ДЕТСТВА · МИР ТВОРЧЕСТВА · МИР ЧУДЕС
-</div>
 
-<button class="to-top" type="button" aria-label="Наверх">↑</button>
+<button class="bc-top" type="button" aria-label="Наверх">↑</button>
 
 </article>
 
 
+<!-- ==================================
+     JAVASCRIPT
+================================== -->
+
 <script>
 (function() {
 
-    const root = document.getElementById('fairy-bird');
+    const root = document.getElementById('book-city');
+
     if (!root) return;
 
-    // Создание мерцающих частиц
+    // Декоративные мерцающие элементы
 
-    const particleBox = root.querySelector('.particles');
+    const particles = root.querySelector('.bc-particles');
 
-    for (let i = 0; i < 28; i++) {
+    for (let i = 0; i < 32; i++) {
 
-        const particle = document.createElement('span');
+        const item = document.createElement('span');
 
-        particle.className = 'particle';
-        particle.style.left = Math.random() * 100 + '%';
-        particle.style.animationDuration = (8 + Math.random() * 12) + 's';
-        particle.style.animationDelay = (Math.random() * 12) + 's';
+        item.className = 'bc-sparkle';
 
-        particleBox.appendChild(particle);
+        item.style.left = Math.random() * 100 + '%';
+        item.style.top = Math.random() * 100 + '%';
+        item.style.animationDelay = Math.random() * 5 + 's';
+        item.style.animationDuration = (3 + Math.random() * 4) + 's';
+
+        particles.appendChild(item);
+
     }
 
-    // Плавное появление разделов
 
-    const sections = root.querySelectorAll('.reveal');
+    // Появление разделов при прокрутке
+
+    const revealElements = root.querySelectorAll('.bc-reveal');
 
     if ('IntersectionObserver' in window) {
 
@@ -1022,29 +1746,37 @@
                 if (entry.isIntersecting) {
 
                     entry.target.classList.add('show');
+
                     observer.unobserve(entry.target);
 
                 }
 
             });
 
-        }, { threshold: 0.08 });
+        }, {
+            threshold: 0.08
+        });
 
-        sections.forEach(function(section) {
-            observer.observe(section);
+        revealElements.forEach(function(element) {
+
+            observer.observe(element);
+
         });
 
     } else {
 
-        sections.forEach(function(section) {
-            section.classList.add('show');
+        revealElements.forEach(function(element) {
+
+            element.classList.add('show');
+
         });
 
     }
 
+
     // Кнопка прокрутки наверх
 
-    const topButton = root.querySelector('.to-top');
+    const topButton = root.querySelector('.bc-top');
 
     window.addEventListener('scroll', function() {
 
@@ -1060,6 +1792,94 @@
         root.scrollIntoView({
             behavior: 'smooth',
             block: 'start'
+        });
+
+    });
+
+
+    // Интерактивный прогресс испытаний
+
+    const checkButtons = root.querySelectorAll('.bc-check');
+
+    const progress = root.querySelector('#bc-progress');
+    const count = root.querySelector('#bc-count');
+    const hint = root.querySelector('#bc-hint');
+
+    const completed = new Set();
+
+    function updateProgress() {
+
+        const total = 4;
+        const done = completed.size;
+
+        progress.style.width = (done / total * 100) + '%';
+
+        count.textContent = done + ' из ' + total;
+
+        if (done === 0) {
+
+            hint.textContent = 'Впереди четыре увлекательных испытания!';
+
+        } else if (done < total) {
+
+            hint.textContent = 'Отлично! Путешествие продолжается.';
+
+        } else {
+
+            hint.textContent = 'Ура! Все четыре испытания пройдены! Добро пожаловать в Книгоград!';
+
+        }
+
+        checkButtons.forEach(function(button) {
+
+            const step = Number(button.dataset.step);
+
+            if (completed.has(step)) {
+
+                button.style.background = '#4b9991';
+                button.style.color = '#ffffff';
+                button.textContent = '✓ ' + step + '. ' + [
+                    'Герои',
+                    'Звуки',
+                    'Охотник',
+                    'Сказка'
+                ][step - 1];
+
+            } else {
+
+                button.style.background = '#ffffff';
+                button.style.color = '#47786c';
+                button.textContent = step + '. ' + [
+                    'Герои',
+                    'Звуки',
+                    'Охотник',
+                    'Сказка'
+                ][step - 1];
+
+            }
+
+        });
+
+    }
+
+    checkButtons.forEach(function(button) {
+
+        button.addEventListener('click', function() {
+
+            const step = Number(button.dataset.step);
+
+            if (completed.has(step)) {
+
+                completed.delete(step);
+
+            } else {
+
+                completed.add(step);
+
+            }
+
+            updateProgress();
+
         });
 
     });
