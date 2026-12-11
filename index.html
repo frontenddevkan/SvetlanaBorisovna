@@ -1,451 +1,1257 @@
+
 <!DOCTYPE html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Трачева Светлана Борисовна - воспитатель первой категории</title>
+
+    <title>Трачева Светлана Борисовна — воспитатель детского сада</title>
+    <meta name="description" content="Педагогическая копилка Трачевой Светланы Борисовны: занятия, творческие проекты, конспекты и методические материалы для дошкольников.">
+
     <style>
-        /* Основные стили */
+        :root {
+            --ink: #41415f;
+            --muted: #77788e;
+            --pink: #ee83ad;
+            --pink-bg: #fff0f5;
+            --purple: #a28be0;
+            --purple-bg: #f0ebff;
+            --blue: #70b8e4;
+            --blue-bg: #eaf6ff;
+            --mint: #65c9ad;
+            --mint-bg: #e7f8f1;
+            --yellow: #e9bd57;
+            --yellow-bg: #fff7df;
+            --coral: #f28e7c;
+            --coral-bg: #fff0eb;
+            --paper: #fffaf7;
+            --white: #ffffff;
+            --shadow: 0 12px 35px rgba(76, 65, 110, .09);
+            --shadow-hover: 0 19px 42px rgba(76, 65, 110, .16);
+        }
+
         * {
+            box-sizing: border-box;
             margin: 0;
             padding: 0;
-            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
         }
 
         body {
-            font-family: 'Comfortaa', cursive;
-            line-height: 1.6;
-            color: #333;
-            background-color: #f9f7f4;
+            font-family: "Trebuchet MS", Arial, sans-serif;
+            color: var(--ink);
+            background:
+                radial-gradient(circle at 5% 22%, rgba(255, 207, 225, .28), transparent 300px),
+                radial-gradient(circle at 95% 55%, rgba(192, 239, 222, .3), transparent 340px),
+                var(--paper);
+            line-height: 1.65;
+            overflow-x: hidden;
         }
 
+        a {
+            color: inherit;
+        }
+
+        .container {
+            width: min(1200px, calc(100% - 40px));
+            margin: 0 auto;
+        }
+
+        /* Цветная верхняя линия */
+
+        .rainbow-line {
+            height: 7px;
+            background: linear-gradient(
+                90deg,
+                #f28db4,
+                #b39ae9,
+                #7dbce8,
+                #72d0b4,
+                #f2cf72,
+                #f29b83
+            );
+        }
+
+        /* Шапка сайта */
+
         .header {
-            background: linear-gradient(135deg, #6a93cb 0%, #a4bfef 100%);
-            padding: 20px 0;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            position: relative;
+            padding: 30px 0 24px;
+            overflow: hidden;
+            background:
+                radial-gradient(circle at 12% 10%, rgba(255,255,255,.25), transparent 250px),
+                radial-gradient(circle at 92% 85%, rgba(255,255,255,.2), transparent 270px),
+                linear-gradient(125deg, #f3a5c5 0%, #b8a5e9 52%, #8bd6c5 100%);
+        }
+
+        .header::before,
+        .header::after {
+            content: "";
+            position: absolute;
+            border: 1px solid rgba(255,255,255,.25);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .header::before {
+            width: 420px;
+            height: 420px;
+            top: -290px;
+            right: 7%;
+        }
+
+        .header::after {
+            width: 300px;
+            height: 300px;
+            bottom: -240px;
+            left: 3%;
         }
 
         .header-container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 20px;
+            position: relative;
+            z-index: 1;
         }
 
         .profile-card {
             display: flex;
             align-items: center;
-            gap: 25px;
-            margin-bottom: 20px;
+            gap: 30px;
+            padding: 27px 34px;
+            border: 1px solid rgba(255,255,255,.7);
+            border-radius: 28px;
+            background: rgba(255,255,255,.9);
+            box-shadow: 0 15px 40px rgba(75, 61, 110, .13);
         }
 
         .profile-image {
-            width: 120px;
-            height: 120px;
+            width: 145px;
+            height: 145px;
+            flex: 0 0 145px;
+            padding: 5px;
             border-radius: 50%;
-            overflow: hidden;
-            border: 4px solid white;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+            background: linear-gradient(135deg, var(--pink), var(--purple), var(--mint));
+            box-shadow: 0 8px 22px rgba(140, 110, 180, .2);
         }
 
         .profile-image img {
+            display: block;
             width: 100%;
             height: 100%;
             object-fit: cover;
+            border: 5px solid white;
+            border-radius: 50%;
+        }
+
+        .profile-info {
+            flex: 1;
+        }
+
+        .profile-kicker {
+            margin-bottom: 7px;
+            color: #b16d9a;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
         }
 
         .profile-info h1 {
-            font-size: 24px;
-            color: white;
             margin-bottom: 5px;
+            color: #554875;
+            font-size: clamp(26px, 4vw, 39px);
+            line-height: 1.2;
         }
 
         .profile-info h2 {
+            margin-bottom: 15px;
+            color: #8d78ba;
             font-size: 18px;
-            color: rgba(255, 255, 255, 0.9);
-            margin-bottom: 10px;
-            font-weight: 400;
+            font-weight: 600;
         }
 
-        .profile-quote p {
-            font-style: italic;
-            color: white;
-            background: rgba(255, 255, 255, 0.2);
-            padding: 10px 15px;
-            border-radius: 8px;
+        .profile-quote {
             display: inline-block;
+            padding: 10px 16px;
+            border-left: 4px solid var(--pink);
+            border-radius: 0 12px 12px 0;
+            background: #fff0f6;
+            color: #795f7d;
+            font-size: 14px;
+            font-style: italic;
+        }
+
+        /* Навигация */
+
+        .nav-wrap {
+            margin-top: 22px;
         }
 
         .main-menu {
             display: flex;
             justify-content: center;
             flex-wrap: wrap;
-            gap: 15px;
+            gap: 8px;
+            padding: 13px;
+            border: 1px solid rgba(255,255,255,.75);
+            border-radius: 20px;
+            background: rgba(255,255,255,.9);
+            box-shadow: 0 8px 25px rgba(75, 61, 110, .1);
         }
 
         .main-menu a {
-            color: white;
-            text-decoration: none;
-            padding: 10px 20px;
-            border-radius: 30px;
-            background: rgba(255, 255, 255, 0.15);
-            transition: all 0.3s ease;
-            display: flex;
+            display: inline-flex;
             align-items: center;
-            gap: 8px;
+            gap: 7px;
+            padding: 9px 13px;
+            border-radius: 30px;
+            color: #655b82;
+            font-size: 13px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: .25s ease;
         }
 
-        .main-menu a:hover {
-            background: rgba(255, 255, 255, 0.3);
+        .main-menu a:hover,
+        .main-menu a.active {
+            color: white;
+            background: linear-gradient(120deg, var(--pink), var(--purple));
+            box-shadow: 0 5px 15px rgba(165, 139, 231, .25);
             transform: translateY(-2px);
         }
 
+        /* Приветственный блок */
+
         .hero {
-            padding: 40px 20px;
-            text-align: center;
             position: relative;
+            padding: 58px 20px 48px;
             overflow: hidden;
         }
 
-        .hero-content {
-            position: relative;
-            height: 150px;
-            margin-bottom: 30px;
-        }
-
-        .floating-icon {
-            position: absolute;
-            font-size: 36px;
-            animation: float 6s ease-in-out infinite;
-        }
-
-        @keyframes float {
-            0%, 100% { transform: translateY(0) rotate(0deg); }
-            50% { transform: translateY(-15px) rotate(5deg); }
-        }
-
-        .profile-quote {
-            max-width: 800px;
+        .hero-inner {
+            display: grid;
+            grid-template-columns: 1.15fr .85fr;
+            align-items: center;
+            gap: 35px;
+            width: min(1100px, 100%);
             margin: 0 auto;
-            padding: 25px;
-            background: white;
-            border-radius: 15px;
-            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
         }
 
-        .profile-quote p {
-            font-size: 18px;
-            line-height: 1.8;
-            color: #555;
+        .hero-text {
+            position: relative;
+            z-index: 1;
         }
+
+        .hero-label {
+            display: inline-block;
+            margin-bottom: 16px;
+            padding: 8px 15px;
+            border: 1px solid #f4d5e4;
+            border-radius: 30px;
+            background: var(--pink-bg);
+            color: #bd6e97;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .hero h2 {
+            margin-bottom: 18px;
+            color: #51466f;
+            font-size: clamp(34px, 5vw, 52px);
+            line-height: 1.15;
+            letter-spacing: -1px;
+        }
+
+        .hero h2 span {
+            color: #df78a7;
+        }
+
+        .hero-text p {
+            max-width: 650px;
+            color: #707589;
+            font-size: 16px;
+            line-height: 1.85;
+        }
+
+        .hero-note {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-top: 23px;
+            color: #7d7198;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .hero-note-icon {
+            display: grid;
+            width: 43px;
+            height: 43px;
+            place-items: center;
+            border-radius: 14px;
+            background: var(--yellow-bg);
+            font-size: 22px;
+        }
+
+        /* Декоративная иллюстрация */
+
+        .hero-art {
+            position: relative;
+            display: grid;
+            min-height: 300px;
+            place-items: center;
+        }
+
+        .art-circle {
+            position: relative;
+            display: grid;
+            width: 250px;
+            height: 250px;
+            place-items: center;
+            border: 2px dashed rgba(165,139,231,.5);
+            border-radius: 50%;
+            background: linear-gradient(145deg, #ffe2ed, #e9e2ff 55%, #d9f6e9);
+            box-shadow: 0 20px 50px rgba(165,139,231,.16);
+        }
+
+        .book-stack {
+            position: relative;
+            width: 145px;
+            height: 120px;
+            transform: rotate(-8deg);
+        }
+
+        .book {
+            position: absolute;
+            left: 0;
+            width: 140px;
+            height: 38px;
+            border: 3px solid rgba(255,255,255,.8);
+            border-radius: 8px 12px 12px 8px;
+            box-shadow: 0 5px 10px rgba(60,50,90,.12);
+        }
+
+        .book:nth-child(1) {
+            bottom: 0;
+            background: #70cbb2;
+            transform: rotate(4deg);
+        }
+
+        .book:nth-child(2) {
+            bottom: 34px;
+            background: #ff91b9;
+            transform: rotate(-3deg);
+        }
+
+        .book:nth-child(3) {
+            bottom: 68px;
+            background: #9c8bdf;
+            transform: rotate(3deg);
+        }
+
+        .book::after {
+            content: "";
+            position: absolute;
+            top: 5px;
+            bottom: 5px;
+            left: 13px;
+            width: 4px;
+            border-radius: 4px;
+            background: rgba(255,255,255,.7);
+        }
+
+        .art-star {
+            position: absolute;
+            font-size: 28px;
+            animation: twinkle 3s ease-in-out infinite;
+        }
+
+        .star-one { top: 10px; right: 25px; color: #eebd4e; }
+        .star-two { bottom: 20px; left: 12px; color: #e887b1; animation-delay: .8s; }
+        .star-three { top: 65px; left: 5px; color: #79cdb7; animation-delay: 1.4s; }
+
+        .art-bubble {
+            position: absolute;
+            display: grid;
+            width: 65px;
+            height: 65px;
+            place-items: center;
+            border: 4px solid white;
+            border-radius: 22px;
+            background: white;
+            box-shadow: var(--shadow);
+            font-size: 29px;
+            animation: bob 5s ease-in-out infinite;
+        }
+
+        .bubble-one { top: 5px; left: 5px; }
+        .bubble-two { right: 0; bottom: 22px; animation-delay: 1s; }
+
+        @keyframes bob {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-12px); }
+        }
+
+        @keyframes twinkle {
+            0%, 100% { opacity: .6; transform: scale(.9); }
+            50% { opacity: 1; transform: scale(1.2); }
+        }
+
+        /* Заголовок раздела */
 
         .main-content {
-            max-width: 1200px;
-            margin: 40px auto;
-            padding: 0 20px;
+            padding: 15px 0 70px;
         }
 
-        .articles-list h2 {
-            font-size: 24px;
-            margin-bottom: 25px;
-            color: #4a6fa5;
-            padding-bottom: 10px;
-            border-bottom: 2px solid #e4eaf2;
+        .section-heading {
+            display: flex;
+            align-items: end;
+            justify-content: space-between;
+            gap: 20px;
+            margin-bottom: 28px;
         }
+
+        .section-kicker {
+            margin-bottom: 5px;
+            color: #c27aa5;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .section-heading h2 {
+            color: #51466f;
+            font-size: clamp(28px, 4vw, 36px);
+            line-height: 1.2;
+        }
+
+        .section-description {
+            max-width: 380px;
+            color: var(--muted);
+            font-size: 14px;
+            text-align: right;
+        }
+
+        /* Карточки статей */
 
         .articles-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
-            gap: 25px;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 22px;
         }
 
         .article-card {
-            background: white;
-            border-radius: 14px;
+            --accent: var(--pink);
+            --tint: var(--pink-bg);
+            position: relative;
+            min-height: 265px;
             overflow: hidden;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-            display: flex;
-            flex-direction: column;
+            border: 1px solid rgba(100,90,130,.07);
+            border-radius: 22px;
+            background: white;
+            box-shadow: var(--shadow);
+            transition: transform .3s ease, box-shadow .3s ease;
         }
 
         .article-card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+            transform: translateY(-7px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .article-card::after {
+            position: absolute;
+            right: -32px;
+            bottom: -48px;
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            background: var(--tint);
+            content: "";
+            opacity: .8;
+            transition: transform .35s ease;
+            pointer-events: none;
+        }
+
+        .article-card:hover::after {
+            transform: scale(1.3);
         }
 
         .article-card > a {
-            text-decoration: none;
-            color: inherit;
             display: flex;
-            flex-direction: column;
             height: 100%;
+            flex-direction: column;
+            color: inherit;
+            text-decoration: none;
         }
 
         .tile-icon {
-            height: 110px;
             display: flex;
+            min-height: 105px;
             align-items: center;
-            justify-content: center;
-            font-size: 46px;
-            background: linear-gradient(135deg, #6a93cb 0%, #a4bfef 100%);
+            justify-content: space-between;
+            padding: 18px 23px;
+            background: linear-gradient(125deg, var(--tint), white);
+        }
+
+        .tile-icon .emoji {
+            display: grid;
+            width: 66px;
+            height: 66px;
+            place-items: center;
+            border: 1px solid rgba(255,255,255,.9);
+            border-radius: 20px;
+            background: rgba(255,255,255,.82);
+            box-shadow: 0 7px 18px rgba(70,60,100,.07);
+            font-size: 34px;
+            transition: transform .3s ease;
+        }
+
+        .article-card:hover .emoji {
+            transform: rotate(-8deg) scale(1.08);
+        }
+
+        .tile-number {
+            color: var(--accent);
+            font-size: 35px;
+            font-weight: 900;
+            opacity: .55;
         }
 
         .tile-body {
-            padding: 20px;
+            position: relative;
+            z-index: 1;
             display: flex;
-            flex-direction: column;
             flex: 1;
+            flex-direction: column;
+            padding: 20px 22px 22px;
         }
 
         .tile-body h3 {
+            margin-bottom: 9px;
+            color: #514b68;
             font-size: 17px;
-            margin-bottom: 10px;
-            color: #4a6fa5;
-            line-height: 1.4;
+            line-height: 1.45;
         }
 
         .tile-body p {
-            color: #666;
-            line-height: 1.6;
-            font-size: 15px;
-            margin-bottom: 15px;
+            margin-bottom: 17px;
+            color: #7b8090;
+            font-size: 14px;
+            line-height: 1.7;
         }
 
         .article-date {
+            position: relative;
+            z-index: 2;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
             margin-top: auto;
-            color: #4a6fa5;
-            font-size: 14px;
-            font-weight: 500;
-            text-decoration: underline;
+            color: var(--accent);
+            font-size: 13px;
+            font-weight: 800;
         }
+
+        .article-date span {
+            transition: transform .2s ease;
+        }
+
+        .article-card:hover .article-date span {
+            transform: translateX(5px);
+        }
+
+        /* Индивидуальные цвета карточек */
+
+        .card-pink {
+            --accent: #e879a8;
+            --tint: #ffe0ed;
+        }
+
+        .card-blue {
+            --accent: #5da8d9;
+            --tint: #dff2ff;
+        }
+
+        .card-purple {
+            --accent: #947bd5;
+            --tint: #eee7ff;
+        }
+
+        .card-mint {
+            --accent: #4bb99c;
+            --tint: #def7ee;
+        }
+
+        .card-yellow {
+            --accent: #d9a52d;
+            --tint: #fff2ce;
+        }
+
+        .card-coral {
+            --accent: #e9826f;
+            --tint: #ffe6df;
+        }
+
+        /* Завершающий блок */
+
+        .closing-note {
+            display: flex;
+            align-items: center;
+            gap: 22px;
+            margin-top: 42px;
+            padding: 27px 32px;
+            border: 1px solid #e8defc;
+            border-radius: 24px;
+            background: linear-gradient(110deg, #f2edff, #fff0f6 55%, #e9faf3);
+        }
+
+        .closing-note-icon {
+            display: grid;
+            width: 65px;
+            height: 65px;
+            flex: 0 0 65px;
+            place-items: center;
+            border-radius: 20px;
+            background: white;
+            box-shadow: 0 7px 20px rgba(100,80,140,.1);
+            font-size: 32px;
+        }
+
+        .closing-note h3 {
+            margin-bottom: 4px;
+            color: #695987;
+            font-size: 19px;
+        }
+
+        .closing-note p {
+            color: #77758b;
+            font-size: 14px;
+        }
+
+        /* Подвал */
 
         .footer {
-            text-align: center;
-            padding: 30px 0;
-            margin-top: 50px;
-            background: linear-gradient(135deg, #6a93cb 0%, #a4bfef 100%);
+            padding: 34px 20px 25px;
+            background: linear-gradient(115deg, #a48ce0, #e99abd 55%, #79cdb8);
             color: white;
+            text-align: center;
         }
 
-        .footer-copyright p {
-            font-size: 14px;
-            opacity: 0.9;
+        .footer-decoration {
+            margin-bottom: 9px;
+            font-size: 24px;
+            letter-spacing: 12px;
+        }
+
+        .footer strong {
+            display: block;
+            margin-bottom: 4px;
+            font-size: 17px;
+        }
+
+        .footer p {
+            font-size: 13px;
+            opacity: .95;
+        }
+
+        /* Кнопка наверх */
+
+        .to-top {
+            position: fixed;
+            right: 24px;
+            bottom: 24px;
+            z-index: 10;
+            display: grid;
+            width: 48px;
+            height: 48px;
+            place-items: center;
+            border: none;
+            border-radius: 16px;
+            background: linear-gradient(135deg, var(--pink), var(--purple));
+            box-shadow: 0 7px 20px rgba(150,110,190,.3);
+            color: white;
+            cursor: pointer;
+            font-size: 22px;
+            opacity: 0;
+            pointer-events: none;
+            transform: translateY(12px);
+            transition: .25s ease;
+        }
+
+        .to-top.visible {
+            opacity: 1;
+            pointer-events: auto;
+            transform: translateY(0);
+        }
+
+        .to-top:hover {
+            transform: translateY(-4px);
+        }
+
+        /* Появление при прокрутке */
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(22px);
+            transition: opacity .65s ease, transform .65s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Планшеты */
+
+        @media (max-width: 900px) {
+            .articles-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .hero-inner {
+                grid-template-columns: 1fr .7fr;
+                gap: 20px;
+            }
+
+            .art-circle {
+                width: 215px;
+                height: 215px;
+            }
+        }
+
+        /* Телефоны */
+
+        @media (max-width: 680px) {
+            .container {
+                width: min(100% - 28px, 520px);
+            }
+
+            .header {
+                padding-top: 20px;
+            }
+
+            .profile-card {
+                flex-direction: column;
+                gap: 16px;
+                padding: 23px 17px;
+                text-align: center;
+            }
+
+            .profile-image {
+                width: 125px;
+                height: 125px;
+                flex-basis: 125px;
+            }
+
+            .profile-info h1 {
+                font-size: 26px;
+            }
+
+            .profile-info h2 {
+                font-size: 16px;
+            }
+
+            .profile-quote {
+                font-size: 13px;
+                text-align: left;
+            }
+
+            .main-menu {
+                gap: 5px;
+                padding: 9px;
+            }
+
+            .main-menu a {
+                padding: 8px 10px;
+                font-size: 12px;
+            }
+
+            .hero {
+                padding: 38px 18px 28px;
+            }
+
+            .hero-inner {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero h2 {
+                font-size: 34px;
+            }
+
+            .hero-text p {
+                font-size: 15px;
+            }
+
+            .hero-note {
+                justify-content: center;
+            }
+
+            .hero-art {
+                min-height: 245px;
+            }
+
+            .art-circle {
+                width: 205px;
+                height: 205px;
+            }
+
+            .section-heading {
+                display: block;
+            }
+
+            .section-description {
+                margin-top: 9px;
+                text-align: left;
+            }
+
+            .articles-grid {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+
+            .article-card {
+                min-height: 235px;
+            }
+
+            .closing-note {
+                align-items: flex-start;
+                padding: 22px 18px;
+            }
+
+            .closing-note-icon {
+                width: 50px;
+                height: 50px;
+                flex-basis: 50px;
+                border-radius: 15px;
+                font-size: 25px;
+            }
+
+            .closing-note h3 {
+                font-size: 16px;
+            }
+
+            .closing-note p {
+                font-size: 13px;
+            }
+
+            .to-top {
+                right: 15px;
+                bottom: 15px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                animation-duration: .01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: .01ms !important;
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none;
+            }
         }
     </style>
-    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
+
 <body>
-<header class="header">
-    <div class="header-container">
-        <div class="profile-card">
-            <div class="profile-image">
-                <img src="./images/avatar.jpeg" alt="Трачева Светлана Борисовна">
-            </div>
-            <div class="profile-info">
-                <h1>Трачева Светлана Борисовна</h1>
-                <h2>Воспитатель первой категории</h2>
-                <div class="profile-quote">
-                    <p>"Основа успеха воспитателя зиждется на безусловной любви к детям"</p>
+
+    <div class="rainbow-line"></div>
+
+    <header class="header" id="top">
+        <div class="container header-container">
+
+            <div class="profile-card">
+                <div class="profile-image">
+                    <img src="./images/avatar.jpeg"
+                         alt="Трачева Светлана Борисовна">
+                </div>
+
+                <div class="profile-info">
+                    <div class="profile-kicker">Мир детства и творчества</div>
+
+                    <h1>Трачева Светлана Борисовна</h1>
+                    <h2>Воспитатель первой категории</h2>
+
+                    <div class="profile-quote">
+                        «Основа успеха воспитателя зиждется на безусловной любви к детям»
+                    </div>
                 </div>
             </div>
-        </div>
 
-        <nav class="main-menu">
-            <a href="./lebedi.html"><i class="fas fa-bird"></i>Лебеди</a>
-            <a href="#"><i class="fas fa-home"></i>Главная</a>
-            <a href="./about.html"><i class="fas fa-user"></i>Обо мне</a>
-            <a href="./article-kover/article-kover.html"><i class="fas fa-carpet"></i>Тюменский ковер</a>
-            <a href="./article1/article1.html"><i class="fas fa-images"></i>Статья-1</a>
-            <a href="./article2/article2.html"><i class="fas fa-video"></i>Статья-2</a>
-            <a href="./article3/article3.html"><i class="fas fa-envelope"></i>Статья-3</a>
-            <a href="article4/article4.html"><i class="fas fa-envelope"></i>Статья-4</a>
-            <a href="article5/article5.html"><i class="fas fa-envelope"></i>Статья-5</a>
-
-            <a href="./article6/article6.html"><i class="fas fa-feather"></i>Статья-6</a>
-            <a href="./images/egik.html"><i class="fas fa-envelope"></i>Статья-7</a>
-            <a href="./skazochnaya-ptitsa.html"><i
-                    class="fas fa-feather"></i>Статья-8</a>
-        </nav>
-    </div>
-</header>
-
-<section class="hero">
-    <div class="hero-content">
-        <div class="floating-icon" style="left: 20%; top: 30%">🎨</div>
-        <div class="floating-icon" style="right: 25%; top: 40%">📚</div>
-        <div class="floating-icon" style="left: 30%; bottom: 20%">🎭</div>
-        <div class="floating-icon" style="right: 35%; bottom: 30%">🧸</div>
-    </div>
-    <div class="profile-quote">
-        <p>Я — воспитатель по призванию. Для меня педагогика — это искусство раскрывать детские таланты через игру, творчество и личный пример. Видеть, как дети растут уверенными, любознательными и подготовленными к жизни — моя главная награда. Верю, что основа воспитания — это любовь к детям и искренняя радость от совместных открытий.</p>
-    </div>
-</section>
-
-<main class="main-content">
-    <div class="articles-list">
-        <h2>Последние статьи</h2>
-
-        <div class="articles-grid">
-
-            <div class="article-card">
-                <a href="./article6/article6.html">
-                    <div class="tile-icon">📚</div>
-                    <div class="tile-body">
-                        <h3>Книжкины именины — путешествие в Книгоград</h3>
-                        <p>Путешествие в волшебный город книг: сказочные герои, испытания и любовь к чтению.</p>
-                        <span class="article-date">Подробнее →</span>
-                    </div>
-                </a>
-            </div>
-
-            <div class="article-card">
-                <a href="./lebedi.html">
-                    <div class="tile-icon">🦢</div>
-                    <div class="tile-body">
-                        <h3>Конспект НОД «Лебеди» для детей старшей группы</h3>
-                        <p>Программные задачи, материалы и оригами «Лебедь» для детей старшей группы.</p>
-                        <span class="article-date">Подробнее →</span>
-                    </div>
-                </a>
-            </div>
-
-            <div class="article-card">
-                <a href="./skazochnaya-ptitsa.html">
-                    <div class="tile-icon">🪶</div>
-                    <div class="tile-body">
-                        <h3>Конспект НОД по аппликации «Сказочная птица»</h3>
-                        <p>Цель: научить детей выполнять аппликацию по образцу, используя цветную бумагу разных цветов. Формировать интерес к данному виду труда.</p>
-                        <span class="article-date">Подробнее →</span>
-                    </div>
-                </a>
-            </div>
-
-            <div class="article-card">
-                <a href="./article-kover/article-kover.html">
-                    <div class="tile-icon">🎨</div>
-                    <div class="tile-body">
-                        <h3>Конспект НОД по пластилинографии «Тюменский ковер»</h3>
-                        <p>Знакомство с историей тюменских ковров, развитие творческих способностей и мелкой моторики через технику пластилинографии.</p>
-                        <span class="article-date">Подробнее →</span>
-                    </div>
-                </a>
-            </div>
-
-            <div class="article-card">
-                <a href="./art.html">
-                    <div class="tile-icon">🖼️</div>
-                    <div class="tile-body">
-                        <h3>Конспект по «Художественно-эстетическому развитию»</h3>
-                        <p>Приобщение детей к искусству, развитие эстетического вкуса и творческого потенциала.</p>
-                        <span class="article-date">Подробнее →</span>
-                    </div>
-                </a>
-            </div>
-
-            <div class="article-card">
-                <a href="./images/egik.html">
-                    <div class="tile-icon">🦔</div>
-                    <div class="tile-body">
-                        <h3>Конспект НОД по аппликации «Ёжик»</h3>
-                        <p>Беседа о внешности, питании, месте обитания и поведении ежа, о зимовке и ежатах.</p>
-                        <span class="article-date">Подробнее →</span>
-                    </div>
-                </a>
-            </div>
-
-            <div class="article-card">
-                <a href="./article1/article1.html">
-                    <div class="tile-icon">🎲</div>
-                    <div class="tile-body">
-                        <h3>Мастер-класс «Лама» — для детей старшей и подготовительной группы</h3>
-                        <p>Инновационные подходы к обучению через игру. Развитие моторики и творческого мышления у дошкольников.</p>
-                        <span class="article-date">Подробнее →</span>
-                    </div>
-                </a>
-            </div>
-
-            <div class="article-card">
-                <a href="./article2/article2.html">
-                    <div class="tile-icon">👷</div>
-                    <div class="tile-body">
-                        <h3>Тема «Профессии» в раннем возрасте</h3>
-                        <p>Развитие понимания различных профессий у дошкольников через игровые методики и творческие задания.</p>
-                        <span class="article-date">Подробнее →</span>
-                    </div>
-                </a>
-            </div>
-
-            <div class="article-card">
-                <a href="./article3/article3.html">
-                    <div class="tile-icon">📖</div>
-                    <div class="tile-body">
-                        <h3>«Зебра» — пешеходный переход</h3>
-                        <p>Формирование представления о дорожном знаке «Пешеходный переход».</p>
-                        <span class="article-date">Подробнее →</span>
-                    </div>
-                </a>
-            </div>
-
-            <div class="article-card">
-                <a href="./article4/article4.html">
-                    <div class="tile-icon">🌳</div>
-                    <div class="tile-body">
-                        <h3>Родительское собрание «Новые технологии в развитии речи»</h3>
-                        <p>«Применение метода синквейн в развитии речи детей старшего дошкольного возраста».</p>
-                        <span class="article-date">Подробнее →</span>
-                    </div>
-                </a>
-            </div>
-
-            <div class="article-card">
-                <a href="./article5/article5.html">
-                    <div class="tile-icon">🧩</div>
-                    <div class="tile-body">
-                        <h3>Квест-игра «Богатырский переполох»</h3>
-                        <p>Конспект проведения подвижных игр на улице в формате квест-игры «Богатырский переполох».</p>
-                        <span class="article-date">Подробнее →</span>
-                    </div>
-                </a>
+            <div class="nav-wrap">
+                <nav class="main-menu" aria-label="Главная навигация">
+                    <a href="./index.html" class="active">🏡 Главная</a>
+                    <a href="./about.html">🌷 Обо мне</a>
+                    <a href="./lebedi.html">🦢 Лебеди</a>
+                    <a href="./article-kover/article-kover.html">🎨 Тюменский ковёр</a>
+                    <a href="./article1/article1.html">🦙 Мастер-класс</a>
+                    <a href="./article2/article2.html">👷 Профессии</a>
+                    <a href="./article3/article3.html">🚸 Зебра</a>
+                    <a href="./article4/article4.html">🌳 Родителям</a>
+                    <a href="./article5/article5.html">🧩 Квесты</a>
+                    <a href="./article6/article6.html">📚 Книгоград</a>
+                    <a href="./images/egik.html">🦔 Ёжик</a>
+                    <a href="./skazochnaya-ptitsa.html">🪶 Сказочная птица</a>
+                </nav>
             </div>
 
         </div>
-    </div>
-</main>
+    </header>
 
-<footer class="footer">
-    <div class="footer-copyright">
-        <p>© 2025 Все права защищены</p>
-    </div>
-</footer>
+    <section class="hero">
+        <div class="hero-inner">
 
-<script>
-    // Анимация при скролле
-    document.addEventListener('DOMContentLoaded', () => {
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if(entry.isIntersecting) {
-                    entry.target.style.opacity = 1;
-                    entry.target.style.transform = 'translateY(0)';
+            <div class="hero-text reveal">
+                <div class="hero-label">Добро пожаловать!</div>
+
+                <h2>
+                    Здесь рождается<br>
+                    <span>волшебство детства</span>
+                </h2>
+
+                <p>
+                    Я — воспитатель по призванию. Для меня педагогика —
+                    это искусство раскрывать детские таланты через игру,
+                    творчество и личный пример. Видеть, как дети растут
+                    уверенными, любознательными и подготовленными к жизни, —
+                    моя главная награда. Верю, что основа воспитания —
+                    это любовь к детям и искренняя радость от совместных открытий.
+                </p>
+
+                <div class="hero-note">
+                    <div class="hero-note-icon">💛</div>
+                    <span>Каждый день — маленькое открытие!</span>
+                </div>
+            </div>
+
+            <div class="hero-art reveal" aria-hidden="true">
+                <div class="art-circle">
+                    <div class="book-stack">
+                        <div class="book"></div>
+                        <div class="book"></div>
+                        <div class="book"></div>
+                    </div>
+
+                    <span class="art-star star-one">✦</span>
+                    <span class="art-star star-two">✧</span>
+                    <span class="art-star star-three">✦</span>
+                </div>
+
+                <div class="art-bubble bubble-one">🎨</div>
+                <div class="art-bubble bubble-two">🧸</div>
+            </div>
+
+        </div>
+    </section>
+
+    <main class="main-content">
+        <div class="container">
+
+            <div class="section-heading reveal">
+                <div>
+                    <div class="section-kicker">Педагогическая копилка</div>
+                    <h2>Последние статьи</h2>
+                </div>
+
+                <p class="section-description">
+                    Идеи, конспекты, творческие проекты и интересные
+                    открытия из жизни дошкольников.
+                </p>
+            </div>
+
+            <div class="articles-grid">
+
+                <!-- Карточка 1. Книжкины именины -->
+                <article class="article-card card-pink reveal">
+                    <a href="./article6/article6.html">
+                        <div class="tile-icon">
+                            <span class="emoji">📚</span>
+                            <span class="tile-number">01</span>
+                        </div>
+                        <div class="tile-body">
+                            <h3>Книжкины именины — путешествие в Книгоград</h3>
+                            <p>
+                                Путешествие в волшебный город книг:
+                                сказочные герои, испытания и любовь к чтению.
+                            </p>
+                            <span class="article-date">Подробнее <span>→</span></span>
+                        </div>
+                    </a>
+                </article>
+
+                <!-- Карточка 2. Лебеди -->
+                <article class="article-card card-blue reveal">
+                    <a href="./lebedi.html">
+                        <div class="tile-icon">
+                            <span class="emoji">🦢</span>
+                            <span class="tile-number">02</span>
+                        </div>
+                        <div class="tile-body">
+                            <h3>Конспект НОД «Лебеди» для детей старшей группы</h3>
+                            <p>
+                                Программные задачи, материалы и оригами
+                                «Лебедь» для детей старшей группы.
+                            </p>
+                            <span class="article-date">Подробнее <span>→</span></span>
+                        </div>
+                    </a>
+                </article>
+
+                <!-- Карточка 3. Сказочная птица -->
+                <article class="article-card card-purple reveal">
+                    <a href="./skazochnaya-ptitsa.html">
+                        <div class="tile-icon">
+                            <span class="emoji">🪶</span>
+                            <span class="tile-number">03</span>
+                        </div>
+                        <div class="tile-body">
+                            <h3>Конспект НОД по аппликации «Сказочная птица»</h3>
+                            <p>
+                                Цель: научить детей выполнять аппликацию
+                                по образцу, используя цветную бумагу разных
+                                цветов. Формировать интерес к данному виду труда.
+                            </p>
+                            <span class="article-date">Подробнее <span>→</span></span>
+                        </div>
+                    </a>
+                </article>
+
+                <!-- Карточка 4. Тюменский ковёр -->
+                <article class="article-card card-mint reveal">
+                    <a href="./article-kover/article-kover.html">
+                        <div class="tile-icon">
+                            <span class="emoji">🎨</span>
+                            <span class="tile-number">04</span>
+                        </div>
+                        <div class="tile-body">
+                            <h3>Конспект НОД по пластилинографии «Тюменский ковёр»</h3>
+                            <p>
+                                Знакомство с историей тюменских ковров,
+                                развитие творческих способностей и мелкой
+                                моторики через технику пластилинографии.
+                            </p>
+                            <span class="article-date">Подробнее <span>→</span></span>
+                        </div>
+                    </a>
+                </article>
+
+                <!-- Карточка 5. Художественно-эстетическое развитие -->
+                <article class="article-card card-yellow reveal">
+                    <a href="./art.html">
+                        <div class="tile-icon">
+                            <span class="emoji">🖼️</span>
+                            <span class="tile-number">05</span>
+                        </div>
+                        <div class="tile-body">
+                            <h3>Конспект по «Художественно-эстетическому развитию»</h3>
+                            <p>
+                                Приобщение детей к искусству, развитие
+                                эстетического вкуса и творческого потенциала.
+                            </p>
+                            <span class="article-date">Подробнее <span>→</span></span>
+                        </div>
+                    </a>
+                </article>
+
+                <!-- Карточка 6. Ёжик -->
+                <article class="article-card card-coral reveal">
+                    <a href="./images/egik.html">
+                        <div class="tile-icon">
+                            <span class="emoji">🦔</span>
+                            <span class="tile-number">06</span>
+                        </div>
+                        <div class="tile-body">
+                            <h3>Конспект НОД по аппликации «Ёжик»</h3>
+                            <p>
+                                Беседа о внешности, питании, месте обитания
+                                и поведении ежа, о зимовке и ежатах.
+                            </p>
+                            <span class="article-date">Подробнее <span>→</span></span>
+                        </div>
+                    </a>
+                </article>
+
+                <!-- Карточка 7. Мастер-класс -->
+                <article class="article-card card-purple reveal">
+                    <a href="./article1/article1.html">
+                        <div class="tile-icon">
+                            <span class="emoji">🎲</span>
+                            <span class="tile-number">07</span>
+                        </div>
+                        <div class="tile-body">
+                            <h3>Мастер-класс «Лама» — для детей старшей и подготовительной группы</h3>
+                            <p>
+                                Инновационные подходы к обучению через игру.
+                                Развитие моторики и творческого мышления
+                                у дошкольников.
+                            </p>
+                            <span class="article-date">Подробнее <span>→</span></span>
+                        </div>
+                    </a>
+                </article>
+
+                <!-- Карточка 8. Профессии -->
+                <article class="article-card card-blue reveal">
+                    <a href="./article2/article2.html">
+                        <div class="tile-icon">
+                            <span class="emoji">👷</span>
+                            <span class="tile-number">08</span>
+                        </div>
+                        <div class="tile-body">
+                            <h3>Тема «Профессии» в раннем возрасте</h3>
+                            <p>
+                                Развитие понимания различных профессий
+                                у дошкольников через игровые методики
+                                и творческие задания.
+                            </p>
+                            <span class="article-date">Подробнее <span>→</span></span>
+                        </div>
+                    </a>
+                </article>
+
+                <!-- Карточка 9. Зебра -->
+                <article class="article-card card-yellow reveal">
+                    <a href="./article3/article3.html">
+                        <div class="tile-icon">
+                            <span class="emoji">🚸</span>
+                            <span class="tile-number">09</span>
+                        </div>
+                        <div class="tile-body">
+                            <h3>«Зебра» — пешеходный переход</h3>
+                            <p>
+                                Формирование представления о дорожном знаке
+                                «Пешеходный переход».
+                            </p>
+                            <span class="article-date">Подробнее <span>→</span></span>
+                        </div>
+                    </a>
+                </article>
+
+                <!-- Карточка 10. Родительское собрание -->
+                <article class="article-card card-mint reveal">
+                    <a href="./article4/article4.html">
+                        <div class="tile-icon">
+                            <span class="emoji">🌳</span>
+                            <span class="tile-number">10</span>
+                        </div>
+                        <div class="tile-body">
+                            <h3>Родительское собрание «Новые технологии в развитии речи»</h3>
+                            <p>
+                                «Применение метода синквейн в развитии речи
+                                детей старшего дошкольного возраста».
+                            </p>
+                            <span class="article-date">Подробнее <span>→</span></span>
+                        </div>
+                    </a>
+                </article>
+
+                <!-- Карточка 11. Богатырский переполох -->
+                <article class="article-card card-pink reveal">
+                    <a href="./article5/article5.html">
+                        <div class="tile-icon">
+                            <span class="emoji">🧩</span>
+                            <span class="tile-number">11</span>
+                        </div>
+                        <div class="tile-body">
+                            <h3>Квест-игра «Богатырский переполох»</h3>
+                            <p>
+                                Конспект проведения подвижных игр на улице
+                                в формате квест-игры «Богатырский переполох».
+                            </p>
+                            <span class="article-date">Подробнее <span>→</span></span>
+                        </div>
+                    </a>
+                </article>
+
+            </div>
+
+            <div class="closing-note reveal">
+                <div class="closing-note-icon">🌈</div>
+                <div>
+                    <h3>Мир детства — мир больших открытий!</h3>
+                    <p>
+                        Пусть каждая игра станет приключением,
+                        каждое занятие — открытием, а каждый день —
+                        поводом для детской улыбки.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-decoration">✦ ✿ ✦</div>
+        <strong>Трачева Светлана Борисовна</strong>
+        <p>Воспитатель первой категории</p>
+        <p style="margin-top: 12px;">© <span id="year"></span> Все права защищены</p>
+    </footer>
+
+    <button class="to-top" id="toTop" aria-label="Вернуться наверх">
+        ↑
+    </button>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            // Автоматический год в подвале
+            document.getElementById("year").textContent =
+                new Date().getFullYear();
+
+            // Появление блоков при прокрутке
+            const revealElements = document.querySelectorAll(".reveal");
+
+            if ("IntersectionObserver" in window) {
+                const observer = new IntersectionObserver(function (entries) {
+                    entries.forEach(function (entry) {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add("visible");
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, {
+                    threshold: 0.12
+                });
+
+                revealElements.forEach(function (element) {
+                    observer.observe(element);
+                });
+            } else {
+                revealElements.forEach(function (element) {
+                    element.classList.add("visible");
+                });
+            }
+
+            // Кнопка возврата к началу страницы
+            const toTop = document.getElementById("toTop");
+
+            window.addEventListener("scroll", function () {
+                if (window.scrollY > 450) {
+                    toTop.classList.add("visible");
+                } else {
+                    toTop.classList.remove("visible");
                 }
             });
-        });
 
-        document.querySelectorAll('.article-card, .video-item').forEach(el => {
-            el.style.opacity = 0;
-            el.style.transform = 'translateY(30px)';
-            el.style.transition = 'all 0.6s ease-out';
-            observer.observe(el);
+            toTop.addEventListener("click", function () {
+                window.scrollTo({
+                    top: 0,
+                    behavior: "smooth"
+                });
+            });
         });
+    </script>
 
-        // Параллакс-эффект для героя
-        window.addEventListener('mousemove', (e) => {
-            const x = (window.innerWidth/2 - e.pageX)/30;
-            const y = (window.innerHeight/2 - e.pageY)/30;
-            document.querySelector('.hero-content').style.transform =
-                `translate(${x}px, ${y}px)`;
-        });
-    });
-</script>
 </body>
 </html>
